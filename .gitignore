@@ -1,0 +1,62 @@
+# ── Python ────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual environment ──────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── Environment variables ────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── IDE & Editor ─────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Docker ───────────────────────────────────────────────────────────
+docker-compose.override.yml
+
+# ── Local Runtime Data & Logs ────────────────────────────────────────
+chroma_data/
+uploads/
+logs/
+*.log
+tmp/
+C:/tmp/
+
+# ── Test, Lint & Coverage Caches ─────────────────────────────────────
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# ── Data, Models, Plots & Experimental Outputs ───────────────────────
+datasets/
+results/
+models/
+plots/
+
+# ── Generated reports ────────────────────────────────────────────────
+docs/*
+!docs/SECURITY.md
+
+# ── AI Tooling Local State ───────────────────────────────────────────
+.claude/
+CLAUDE.md
