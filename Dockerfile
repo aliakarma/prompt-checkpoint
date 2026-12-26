@@ -19,7 +19,7 @@ RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
 FROM python:3.12-slim
 
 LABEL maintainer="Prompt Checkpoint Team"
-LABEL description="Prompt Checkpoint runtime — Phase 1"
+LABEL description="Prompt Checkpoint runtime for prompt-injection defense"
 
 WORKDIR /app
 
@@ -45,6 +45,6 @@ EXPOSE 8080
 
 # Health check
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
-    CMD python -c "import httpx; httpx.get('http://localhost:8080/health')" || exit 1
+    CMD python -c "import httpx; httpx.get('http://localhost:8080/health', timeout=4.0).raise_for_status()" || exit 1
 
 CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8080"]
