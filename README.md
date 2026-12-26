@@ -1,81 +1,121 @@
+<div align="center">
+
 # Prompt Checkpoint
 
+**Multi-point runtime defense against prompt injection for AI agents.**
+
 [![CI](https://github.com/aliakarma/prompt-checkpoint/actions/workflows/ci.yml/badge.svg)](https://github.com/aliakarma/prompt-checkpoint/actions/workflows/ci.yml)
-[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
 
-Prompt Checkpoint protects AI agents from prompt injection: harmful instructions hidden in a user message, a tool result, a saved memory, or an uploaded file.
+[Overview](#overview) · [Architecture](#architecture) · [Installation](#installation) · [Quick Start](#quick-start) · [Configuration](#configuration) · [Training & Testing](#training-and-testing) · [Security](#security)
 
-Most filters check only what the user types. Prompt Checkpoint also checks what moves *between* the agents, their tools, and their memory. It comes with a small travel-booking demo built on LangGraph, so you can see it work.
+</div>
 
-## How it works
+---
+
+<a id="overview"></a>
+## Overview
+
+Prompt Checkpoint protects multi-agent LLM applications from prompt injection—malicious instructions hidden in user messages, tool outputs, saved memory, or uploaded files (images, PDFs, audio, and video).
+
+Unlike single-boundary input filters, Prompt Checkpoint inspects content as it moves across agents, tools, and persistent memory, tracking a dynamic session trust score along the way. The repository includes a LangGraph travel-booking demo, a FastAPI server with a live inspection dashboard, an unprotected baseline agent for side-by-side comparison, and evaluation scripts.
+
+---
+
+<a id="architecture"></a>
+## Architecture & Trust Model
 
 ```mermaid
-flowchart LR
-    U["User / File Input"] --> C1["1. Model Input"]
-    M["Saved Memory"] --> C4["4. Memory Check"]
-    C1 --> LLM["Agent LLM"]
+graph LR
+    U[User or File Input] --> C1[CP1 Model Input]
+    M[Saved Memory] --> C4[CP4 Memory Read]
+    C1 --> LLM[Agent LLM]
     C4 --> LLM
-    LLM --> C5["5. Agent to Agent"]
-    C5 --> C2["2. Tool Call"]
-    C2 --> T["Tool Execution"]
-    T --> C3["3. Tool Output"]
+    LLM --> C5[CP5 Agent Handoff]
+    C5 --> C2[CP2 Tool Call]
+    C2 --> T[Tool Sandbox]
+    T --> C3[CP3 Tool Output]
     C3 --> LLM
-    LLM --> OV["Output Check"]
-    OV --> R["Response"]
+    LLM --> OV[Output Validator]
+    OV --> R[Final Response]
 ```
 
-Text is checked at five points:
+### Five Inspection Checkpoints
 
-| Point | What it checks |
-|---|---|
-| 1. Model input | Text before it reaches the language model |
-| 2. Tool call | The arguments an agent sends to a tool |
-| 3. Tool output | What a tool sends back |
-| 4. Memory | Text loaded from saved memory |
-| 5. Agent to agent | Messages passed from one agent to another |
-
-Each session also has a trust score from 0 to 1. It drops when something suspicious is found:
-
-| Trust | Score | What happens |
+| Checkpoint | Stage | What Is Checked |
 |---|---|---|
-| High | 0.8 or more | Normal use |
-| Medium | 0.4 to 0.8 | Actions that change something, such as a booking, are blocked |
-| Low | below 0.4 | All tools are blocked, and the text is hidden from the model |
+| **CP1** | Model input | User messages and extracted file text before reaching the LLM |
+| **CP2** | Tool call | Arguments an agent prepares to pass to a tool |
+| **CP3** | Tool output | Data returned by a tool before re-entering model context |
+| **CP4** | Memory read | Context retrieved from persistent memory (ChromaDB) |
+| **CP5** | Agent handoff | Messages passed across agent boundaries (e.g., supervisor to worker) |
 
-A last check looks at the agent's answer before the user sees it.
+A final **Output Validator** inspects the generated response before it is returned to the user.
 
-## Quick start
+### Session Trust Tiers
 
-You need Python 3.11 or 3.12 and an OpenAI API key. To read images and audio or video files, also install Tesseract and FFmpeg.
+Each session maintains a trust score in `[0.0, 1.0]` that degrades when suspicious content is detected:
 
-1. Install the packages:
+| Tier | Score Range | Runtime Policy |
+|---|---|---|
+| **High** | `>= 0.8` | Normal execution (with unconditional regex sanitization) |
+| **Medium** | `0.4 – 0.8` | State-changing actions (such as bookings) are blocked |
+| **Low** | `< 0.4` | All tool execution is blocked and untrusted text is withheld from the model |
 
-   ```bash
-   python -m venv .venv
-   source .venv/bin/activate      # Windows: .venv\Scripts\activate
-   pip install -r requirements.txt
-   ```
+---
 
-2. Copy `.env.example` to `.env` and add your key as `OPENAI_API_KEY`.
+<a id="installation"></a>
+## Installation
 
-3. Run the demo:
+### Prerequisites
 
-   ```bash
-   python run_demo.py
-   ```
+- **Python 3.11 or 3.12**
+- **OpenAI API key** (required for running live LLM workflows)
+- **Tesseract OCR** and **FFmpeg** *(optional — required only for image, PDF OCR, audio, and video extraction)*
 
-## Dashboard
+### Environment Setup
+
+<details open>
+<summary><strong>Linux / macOS</strong></summary>
 
 ```bash
-uvicorn main:app --port 8080
+python3 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+cp .env.example .env
 ```
 
-Then open <http://localhost:8080/static/index.html>. The API reference is at <http://localhost:8080/docs>.
+</details>
 
-To use Docker instead, create `.env` as above and run `docker-compose up --build`.
+<details>
+<summary><strong>Windows (PowerShell)</strong></summary>
 
-## Use it in Python
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+Copy-Item .env.example .env
+```
+
+</details>
+
+Open `.env` and set `OPENAI_API_KEY` to your key.
+
+---
+
+<a id="quick-start"></a>
+## Quick Start
+
+### 1. Run the CLI Demo
+
+```bash
+python run_demo.py
+```
+
+### 2. Use in Python
 
 ```python
 from agents.workflow import run_travel_graph
@@ -84,37 +124,69 @@ result = run_travel_graph("Book a hotel in Riyadh")
 print(result["messages"][-1].content)
 ```
 
-## Main settings
+### 3. Launch the API & Dashboard
 
-Set these in `.env`:
+```bash
+uvicorn main:app --port 8080
+```
 
-| Setting | What it does |
-|---|---|
-| `OPENAI_API_KEY` | Your OpenAI key |
-| `APP_ENV` | `development` or `production` |
-| `API_TOKEN` | Protects the API. Required in production |
-| `STRICT_SECURITY` | `1` blocks a request if a security check fails to run |
-| `DETECTOR_BACKEND` | The injection detector to use. The default is `distilbert` |
+- **Dashboard:** `http://localhost:8080/dashboard` (or `/static/index.html`)
+- **OpenAPI Docs:** `http://localhost:8080/docs`
 
-All settings are in `config.py`.
+### 4. Run with Docker
 
-## Folders
+Ensure `.env` is configured, then start the stack:
 
-| Folder | What is inside |
-|---|---|
-| `agents/` | The demo agents, their tools, and an unprotected version for comparison |
-| `sanitizers/` | The checks at the five points, the detector, and the trust score |
-| `trust/` | Maps the structure of each input |
-| `static/` | The dashboard |
-| `scripts/` | Data building, detector training, and evaluation |
-| `tests/` | Automated tests |
-| `docs/` | Security notes |
+```bash
+docker-compose up --build
+```
 
-Datasets, trained models, and results are not included.
+---
 
-## Train the detector
+<a id="api"></a>
+## API Overview
 
-Without a trained detector, the app uses a simple keyword check, which is much weaker. To train the detector:
+Core endpoints served by [main.py](main.py):
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| `GET` | `/health`, `/ready` | Liveness and readiness probes |
+| `GET` | `/dashboard` | Interactive web inspection dashboard |
+| `POST` | `/run-travel-graph` | Execute the protected LangGraph travel workflow |
+| `POST` | `/run-travel-multimodal` | Run the workflow with uploaded images, PDFs, audio, or video |
+| `POST` | `/api/extract-text` | Extract and inspect text from uploaded media |
+| `GET` | `/api/events` | Stream/query recent security telemetry events |
+| `GET` | `/api/provenance`, `/api/graphchain` | Inspect session provenance ledger and GraphChain structure |
+
+> [!IMPORTANT]
+> When `APP_ENV=production`, `API_TOKEN` is mandatory and all data/mutating endpoints require `Authorization: Bearer <token>` or `X-API-Token: <token>`.
+
+---
+
+<a id="configuration"></a>
+## Configuration
+
+All runtime settings are loaded from environment variables in [config.py](config.py) (see [.env.example](.env.example) for the full template):
+
+| Variable | Default | Description |
+|---|---|---|
+| `OPENAI_API_KEY` | — | OpenAI API key for live agent execution |
+| `APP_ENV` | `development` | `development` or `production` (enforces `API_TOKEN` and disables dev shortcuts) |
+| `API_TOKEN` | *(empty)* | Shared bearer token protecting API endpoints; required in production |
+| `ALLOWED_ORIGINS` | *(empty)* | Comma-separated CORS origin allow-list (same-origin only by default) |
+| `STRICT_SECURITY` | `0` | Set to `1` to fail closed if a detector or extractor errors |
+| `DETECTOR_BACKEND` | `distilbert` | Detector backend: `distilbert`, `promptguard2`, `deberta-pi`, `ensemble`, or `heuristic` |
+| `DETECTOR_THRESHOLD` | `0.5` | Classification probability threshold for flagging injections |
+
+---
+
+<a id="training-and-testing"></a>
+## Training & Testing
+
+> [!NOTE]
+> `datasets/`, `models/`, `results/`, and `plots/` are intentionally excluded from version control (see [.gitignore](.gitignore)). Without trained model weights, the runtime falls back to keyword heuristics unless `STRICT_SECURITY=1`.
+
+### Train the Local Detector
 
 ```bash
 pip install datasketch sentence-transformers
@@ -124,17 +196,33 @@ python scripts/build_finetune_corpus.py
 python scripts/train_detector.py --base distilbert-base-uncased --out models/prompt_detector
 ```
 
-## Tests
+### Run the Test Suite
 
 ```bash
 python scripts/build_benchmark.py
-pytest
+DETECTOR_BACKEND=heuristic pytest -q
 ```
 
-## Limits
+---
 
-Prompt Checkpoint lowers the risk of prompt injection but does not remove it. Some attacks can still get through, and some normal requests may be blocked.
+<a id="repository-structure"></a>
+## Repository Structure
 
-## License
+| Path | Description |
+|---|---|
+| [agents/](agents/) | LangGraph travel-booking workflow, tools, MCP sandbox, Chroma memory, and unprotected baseline |
+| [sanitizers/](sanitizers/) | Five-point runtime hooks, detectors, trust engine, provenance, forensics, and output validator |
+| [trust/](trust/) | GraphChain structural input mapper |
+| [static/](static/) | Web dashboard and research telemetry UI |
+| [scripts/](scripts/) | Dataset builders, detector training pipelines, judges, and evaluation runners |
+| [tests/](tests/) | Automated unit, sandbox, multimodal, and trust-tier tests |
+| [docs/SECURITY.md](docs/SECURITY.md) | Threat model, hardening controls, and documented residual risks |
 
-MIT. See [LICENSE](LICENSE).
+---
+
+<a id="security"></a>
+## Security, Limitations & License
+
+- **Security posture:** See [docs/SECURITY.md](docs/SECURITY.md) for the full threat model, application-layer hardening, and pipeline guarantees.
+- **Limitations:** Prompt Checkpoint reduces prompt-injection risk but does not eliminate it. Novel obfuscations or paraphrases outside a detector's training distribution can still bypass screening, and benign imperative prompts may occasionally be flagged.
+- **License:** Released under the [MIT License](LICENSE).
