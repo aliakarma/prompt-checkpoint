@@ -4,7 +4,6 @@
 
 **Multi-point runtime defense against prompt injection for AI agents.**
 
-[![CI](https://github.com/aliakarma/prompt-checkpoint/actions/workflows/ci.yml/badge.svg)](https://github.com/aliakarma/prompt-checkpoint/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
 
