@@ -1,0 +1,30 @@
+[project]
+name = "prompt-checkpoint"
+version = "0.1.0"
+description = "Multi-point runtime defense against prompt injection for AI agents."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+exclude = [
+    ".git",
+    ".venv",
+    "venv",
+    "__pycache__",
+    "datasets",
+    "models",
+    "results",
+    "plots",
+]
+
+[tool.ruff.lint]
+# Critical correctness checks enabled by default so CI stays green.
+# Expand incrementally (e.g., ["E", "F", "I", "W"]) as existing modules are cleaned up.
+select = ["E9", "F63", "F7", "F82"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
