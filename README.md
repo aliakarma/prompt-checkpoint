@@ -1,10 +1,29 @@
 # Prompt Checkpoint
 
+[![CI](https://github.com/aliakarma/prompt-checkpoint/actions/workflows/ci.yml/badge.svg)](https://github.com/aliakarma/prompt-checkpoint/actions/workflows/ci.yml)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 Prompt Checkpoint protects AI agents from prompt injection: harmful instructions hidden in a user message, a tool result, a saved memory, or an uploaded file.
 
 Most filters check only what the user types. Prompt Checkpoint also checks what moves *between* the agents, their tools, and their memory. It comes with a small travel-booking demo built on LangGraph, so you can see it work.
 
 ## How it works
+
+```mermaid
+flowchart LR
+    U["User / File Input"] --> C1["1. Model Input"]
+    M["Saved Memory"] --> C4["4. Memory Check"]
+    C1 --> LLM["Agent LLM"]
+    C4 --> LLM
+    LLM --> C5["5. Agent to Agent"]
+    C5 --> C2["2. Tool Call"]
+    C2 --> T["Tool Execution"]
+    T --> C3["3. Tool Output"]
+    C3 --> LLM
+    LLM --> OV["Output Check"]
+    OV --> R["Response"]
+```
 
 Text is checked at five points:
 
