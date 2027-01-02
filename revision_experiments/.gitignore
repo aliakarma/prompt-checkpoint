@@ -1,0 +1,7 @@
+# The repository ignores datasets/, results/, and logs. This folder holds the data of the article, so keep them here.
+!datasets/
+!results/
+__pycache__/
+.ruff_cache/
+_venv/
+*.log

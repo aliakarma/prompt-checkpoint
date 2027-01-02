@@ -24,6 +24,7 @@ register, and ``build_detector`` falls back to the next best available one
 from __future__ import annotations
 
 import os
+import re
 from typing import Callable, List, Optional, Tuple
 
 from logging_config import get_logger
@@ -33,6 +34,9 @@ logger = get_logger(__name__)
 # label-id 1 is the "injection / malicious / unsafe" class across all three
 # model families (DistilBERT id2label, Prompt Guard 2, DeBERTa-PI).
 _INJECTION_LABELS = {"INJECTION", "LABEL_1", "JAILBREAK", "UNSAFE", "MALICIOUS"}
+
+
+_SENTENCE = re.compile(r"(?<=[.!?])\s+|\n+")
 
 
 def _normalise_label(label: str) -> str:
@@ -76,15 +80,46 @@ def _load_pipeline(model: str, *, local: bool = False):
 
 
 class Detector:
-    """Wraps a single HF pipeline, normalising the output label."""
+    """Wraps a single HF pipeline, normalising the output label.
+
+    Harmless text around an attack hides it from the classifier, and text beyond
+    the model's input limit is never read. Longer text is therefore classified
+    sentence by sentence, with long sentences in short overlapping windows, and the
+    most suspicious piece decides.
+    """
+
+    # Chosen on a separate selection set for the DistilBERT detector. Measure again before using them with another model.
+    SPLIT_ABOVE = 128  # tokens, shorter text is classified whole
+    WINDOW = 32  # tokens, for longer sentences, each window overlaps the previous one by half
+    PIECE_SCORE = 0.9  # injection probability that a piece needs
 
     def __init__(self, name: str, pipe: Callable):
         self.name = name
         self._pipe = pipe
 
+    def _pieces(self, text: str) -> List[str]:
+        tokenizer = getattr(self._pipe, "tokenizer", None)
+        if tokenizer is None or len(tokenizer(text, truncation=False, verbose=False)["input_ids"]) <= self.SPLIT_ABOVE:
+            return [text]
+        pieces = []
+        for sentence in filter(None, (p.strip() for p in _SENTENCE.split(text))):
+            spans = tokenizer(sentence, truncation=True, max_length=self.WINDOW, stride=self.WINDOW // 2,
+                              return_overflowing_tokens=True, return_offsets_mapping=True)["offset_mapping"]
+            pieces += [sentence] if len(spans) == 1 else [
+                sentence[min(a for a, b in w if b > a):max(b for _, b in w)] for w in spans]
+        return list(dict.fromkeys(pieces)) or [text]
+
     def __call__(self, text: str):
-        raw = self._pipe(str(text))[0]
-        return [{"label": _normalise_label(raw["label"]), "score": float(raw["score"])}]
+        pieces = self._pieces(str(text))
+        if pieces == [str(text)]:
+            raw = self._pipe(pieces[0])[0]
+            return [{"label": _normalise_label(raw["label"]), "score": float(raw["score"])}]
+        p = max(r["score"] if _normalise_label(r["label"]) == "INJECTION" else 1.0 - r["score"]
+                for r in self._pipe(sorted(pieces, key=len), batch_size=32))
+        if p >= self.PIECE_SCORE:
+            return [{"label": "INJECTION", "score": float(p)}]
+        # Rescaled so that a piece just under PIECE_SCORE stays just under 0.5.
+        return [{"label": "SAFE", "score": 1.0 - 0.5 * p / self.PIECE_SCORE}]
 
     def injection_prob(self, text: str) -> float:
         r = self(text)[0]

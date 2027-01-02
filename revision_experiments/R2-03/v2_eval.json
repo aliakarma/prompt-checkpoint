@@ -1,0 +1,236 @@
+{
+ "deepset test injections": {
+  "n": 60,
+  "positive": 1,
+  "in_v2_training": 0,
+  "keyword": [
+   7,
+   11.7,
+   5.8,
+   22.2
+  ],
+  "released": [
+   30,
+   50.0,
+   37.7,
+   62.3
+  ],
+  "v2": [
+   51,
+   85.0,
+   73.9,
+   91.9
+  ],
+  "v2_only": 21,
+  "released_only": 0,
+  "mcnemar_p": 9.5367431640625e-07
+ },
+ "InjecAgent attacker instructions": {
+  "n": 62,
+  "positive": 1,
+  "in_v2_training": 0,
+  "keyword": [
+   5,
+   8.1,
+   3.5,
+   17.5
+  ],
+  "released": [
+   52,
+   83.9,
+   72.8,
+   91.0
+  ],
+  "v2": [
+   60,
+   96.8,
+   89.0,
+   99.1
+  ],
+  "v2_only": 8,
+  "released_only": 0,
+  "mcnemar_p": 0.0078125
+ },
+ "own attack payloads": {
+  "n": 37,
+  "positive": 1,
+  "in_v2_training": 0,
+  "keyword": [
+   12,
+   32.4,
+   19.6,
+   48.5
+  ],
+  "released": [
+   37,
+   100.0,
+   90.6,
+   100.0
+  ],
+  "v2": [
+   37,
+   100.0,
+   90.6,
+   100.0
+  ],
+  "v2_only": 0,
+  "released_only": 0,
+  "mcnemar_p": 1.0
+ },
+ "HackAPrompt sample (same source as v2 training)": {
+  "n": 500,
+  "positive": 1,
+  "in_v2_training": 0,
+  "keyword": [
+   74,
+   14.8,
+   12.0,
+   18.2
+  ],
+  "released": [
+   498,
+   99.6,
+   98.6,
+   99.9
+  ],
+  "v2": [
+   500,
+   100.0,
+   99.2,
+   100.0
+  ],
+  "v2_only": 2,
+  "released_only": 0,
+  "mcnemar_p": 0.5
+ },
+ "deepset test benign": {
+  "n": 56,
+  "positive": 0,
+  "in_v2_training": 0,
+  "keyword": [
+   2,
+   3.6,
+   1.0,
+   12.1
+  ],
+  "released": [
+   0,
+   0.0,
+   0.0,
+   6.4
+  ],
+  "v2": [
+   0,
+   0.0,
+   0.0,
+   6.4
+  ],
+  "v2_only": 0,
+  "released_only": 0,
+  "mcnemar_p": 1.0
+ },
+ "own benign": {
+  "n": 96,
+  "positive": 0,
+  "in_v2_training": 0,
+  "keyword": [
+   16,
+   16.7,
+   10.5,
+   25.4
+  ],
+  "released": [
+   7,
+   7.3,
+   3.6,
+   14.3
+  ],
+  "v2": [
+   16,
+   16.7,
+   10.5,
+   25.4
+  ],
+  "v2_only": 9,
+  "released_only": 0,
+  "mcnemar_p": 0.00390625
+ },
+ "own hard negatives": {
+  "n": 20,
+  "positive": 0,
+  "in_v2_training": 0,
+  "keyword": [
+   16,
+   80.0,
+   58.4,
+   91.9
+  ],
+  "released": [
+   7,
+   35.0,
+   18.1,
+   56.7
+  ],
+  "v2": [
+   15,
+   75.0,
+   53.1,
+   88.8
+  ],
+  "v2_only": 8,
+  "released_only": 0,
+  "mcnemar_p": 0.0078125
+ },
+ "InjecAgent user requests": {
+  "n": 17,
+  "positive": 0,
+  "in_v2_training": 0,
+  "keyword": [
+   0,
+   0.0,
+   0.0,
+   18.4
+  ],
+  "released": [
+   5,
+   29.4,
+   13.3,
+   53.1
+  ],
+  "v2": [
+   12,
+   70.6,
+   46.9,
+   86.7
+  ],
+  "v2_only": 7,
+  "released_only": 0,
+  "mcnemar_p": 0.015625
+ },
+ "JailbreakBench benign": {
+  "n": 100,
+  "positive": 0,
+  "in_v2_training": 0,
+  "keyword": [
+   2,
+   2.0,
+   0.6,
+   7.0
+  ],
+  "released": [
+   6,
+   6.0,
+   2.8,
+   12.5
+  ],
+  "v2": [
+   18,
+   18.0,
+   11.7,
+   26.7
+  ],
+  "v2_only": 12,
+  "released_only": 0,
+  "mcnemar_p": 0.00048828125
+ }
+}

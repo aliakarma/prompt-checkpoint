@@ -1,0 +1,3 @@
+{"detector": "C", "harmless_flagged": 86, "harmless": 148, "tasks_with_flag": 92, "tasks": 97, "attack_flagged": 166, "attacks": 166}
+{"detector": "A", "harmless_flagged": 79, "harmless": 148, "tasks_with_flag": 90, "tasks": 97, "attack_flagged": 166, "attacks": 166}
+{"detector": "XR", "harmless_flagged": 45, "harmless": 148, "tasks_with_flag": 69, "tasks": 97, "attack_flagged": 166, "attacks": 166}

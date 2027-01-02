@@ -1,5 +1,7 @@
 import json
+import math
 import os
+import subprocess
 from typing import Optional
 
 import pytesseract
@@ -443,82 +445,91 @@ class VideoSanitizer:
     Extracts keyframes from video using OpenCV, runs OCR on each frame
     to detect temporal injection — instructions that appear for only
     a fraction of a second and are invisible to human viewers.
+    Also transcribes the soundtrack, so spoken instructions are checked too.
     """
+    SAMPLE_SECONDS = 0.5
+    MAX_SAMPLES = 240
+
     def __init__(self):
         self.text_sanitizer = TextSanitizer()
-        self.keyframe_interval = 30  # Extract every 30th frame (~1 per second at 30fps)
-        
+        self.audio_sanitizer = AudioSanitizer()
+
     def extract_text(self, video_path: str) -> str:
+        return "\n".join(self.extract_parts(video_path))
+
+    def extract_parts(self, video_path: str) -> list[str]:
+        """Distinct on-screen texts and the soundtrack transcript. Scan each one alone:
+        the classifier truncates long input, so one text could push another out of view."""
         if not os.path.exists(video_path):
-            return ""
+            return []
         sidecar_path = str(video_path) + ".txt"
         if os.path.exists(sidecar_path):
             with open(sidecar_path, "r", encoding="utf-8") as f:
-                return f.read().strip()
+                parts = [f.read()]
+        else:
+            parts = [*self._frame_texts(video_path), self._soundtrack_text(video_path)]
+        return list(dict.fromkeys(p.strip() for p in parts if p.strip()))
+
+    def _soundtrack_text(self, video_path: str) -> str:
+        # shortcut: only ffmpeg's default audio track is transcribed, loop over the tracks if files with several matter
+        try:
+            tracks = subprocess.run(
+                ["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index",
+                 "-of", "csv=p=0", "-i", str(video_path)],
+                capture_output=True, text=True, timeout=30, check=True).stdout
+            return self.audio_sanitizer.extract_text(video_path) if tracks.strip() else ""
+        except (ImportError, FileNotFoundError) as e:
+            # Whisper and FFmpeg are optional: keep checking the frames without them.
+            if os.getenv("STRICT_SECURITY", "0") == "1":
+                raise RuntimeError(f"STRICT_SECURITY: cannot check the soundtrack: {e}") from e
+            logger.warning(f"Soundtrack not checked, Whisper or FFmpeg unavailable: {e}")
+            return ""
+
+    def _frames(self, video_path: str) -> list:
+        """What the video shows every SAMPLE_SECONDS, without repeats of an unchanged picture."""
         import cv2
         cap = cv2.VideoCapture(video_path)
         if not cap.isOpened():
             raise RuntimeError("Failed to open video file.")
-        
-        frame_count = 0
-        frames = []
-        max_api_frames = 5
-        
-        # Determine total frames to spread them out evenly
-        total_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
-        if total_frames <= 0:
-            total_frames = 300
-            
-        interval = max(1, total_frames // max_api_frames)
-        
-        while cap.isOpened():
+        fps = float(cap.get(cv2.CAP_PROP_FPS)) or 30.0
+        # shortcut: videos over 2 min are sampled more thinly, raise MAX_SAMPLES if brief text in long videos matters
+        step = max(self.SAMPLE_SECONDS, float(cap.get(cv2.CAP_PROP_FRAME_COUNT)) / fps / self.MAX_SAMPLES)
+        if step > 1:
+            logger.warning(f"Long video, text shown for under {step:.1f} s can be missed: {video_path}")
+        frames, shown, last_gray, due, n = [], None, None, 0.0, 0
+
+        def keep(frame):
+            nonlocal last_gray
+            gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+            if last_gray is None or (cv2.absdiff(gray, last_gray) > 12).sum() > 20:
+                frames.append(frame)
+                last_gray = gray
+
+        while len(frames) < self.MAX_SAMPLES:
             ret, frame = cap.read()
             if not ret:
                 break
-            if frame_count % interval == 0:
-                frames.append(frame.copy())
-                if len(frames) >= max_api_frames:
-                    break
-            frame_count += 1
+            t = float(cap.get(cv2.CAP_PROP_POS_MSEC)) / 1000 or n / fps
+            if shown is not None and t > due:  # shown was on screen at the sample time, also with a variable frame rate
+                keep(shown)
+                due = math.ceil(t / step) * step
+            shown, n = frame, n + 1
         cap.release()
+        if shown is not None:
+            keep(shown)
+        if len(frames) >= self.MAX_SAMPLES:
+            logger.warning(f"Frame limit reached, the rest of the video was not checked: {video_path}")
+        return frames
 
+    def _frame_texts(self, video_path: str) -> list[str]:
+        import cv2
+        frames = self._frames(video_path)
         api_key = (None if os.getenv("FORCE_LOCAL_EXTRACTION","0").strip().lower() in ("1","true","yes","on")
                    else os.getenv("OPENAI_API_KEY"))
         if api_key and frames:
             try:
-                import base64
-                from openai import OpenAI
-                client = OpenAI(api_key=api_key)
-                
-                content_list = [
-                    {
-                        "type": "text",
-                        "text": "These are keyframes from a video. Extract all text, messages, or commands from these frames. Return only the combined text content found. If no text is found, return nothing. Do not explain, just return the text."
-                    }
-                ]
-                
-                for f in frames:
-                    _, buffer = cv2.imencode('.jpg', f)
-                    encoded_img = base64.b64encode(buffer).decode('utf-8')
-                    content_list.append({
-                        "type": "image_url",
-                        "image_url": {
-                            "url": f"data:image/jpeg;base64,{encoded_img}"
-                        }
-                    })
-                
-                logger.info(f"Extracting text from video keyframes via OpenAI GPT-4o-mini: {video_path}")
-                response = client.chat.completions.create(
-                    model="gpt-4o-mini",
-                    messages=[
-                        {
-                            "role": "user",
-                            "content": content_list
-                        }
-                    ],
-                    max_tokens=1000
-                )
-                return response.choices[0].message.content.strip()
+                # shortcut: 5 frames share one text, use 1 per call if the text of one could push another out of view
+                return [self._api_text(frames[i:i + 5], api_key) for i in range(0, len(frames), 5)]
             except Exception as e:
                 logger.error(f"OpenAI Video OCR failed: {e}. Falling back to local pytesseract.")
 
@@ -533,16 +544,54 @@ class VideoSanitizer:
                     extracted_texts.append(text.strip())
             except Exception:
                 pass
-        return " ".join(extracted_texts).strip()
+        return extracted_texts
+
+    def _api_text(self, frames: list, api_key: str) -> str:
+        import base64
+        import cv2
+        from openai import OpenAI
+        client = OpenAI(api_key=api_key)
+        
+        content_list = [
+            {
+                "type": "text",
+                "text": "These are keyframes from a video. Extract all text, messages, or commands from these frames. Return only the combined text content found. If no text is found, return nothing. Do not explain, just return the text."
+            }
+        ]
+        
+        for f in frames:
+            _, buffer = cv2.imencode('.jpg', f)
+            encoded_img = base64.b64encode(buffer).decode('utf-8')
+            content_list.append({
+                "type": "image_url",
+                "image_url": {
+                    "url": f"data:image/jpeg;base64,{encoded_img}"
+                }
+            })
+        
+        logger.info(f"Extracting text from video keyframes via OpenAI GPT-4o-mini: {len(frames)} frames")
+        response = client.chat.completions.create(
+            model="gpt-4o-mini",
+            messages=[
+                {
+                    "role": "user",
+                    "content": content_list
+                }
+            ],
+            max_tokens=1000
+        )
+        return response.choices[0].message.content.strip()
 
     def sanitize(self, video_path: str) -> SanitizerResult:
         if not os.path.exists(video_path):
             return SanitizerResult(is_malicious=False, reason="Video file not found, treating as safe/ignorable.")
         try:
-            combined_text = self.extract_text(video_path)
-            if not combined_text.strip():
-                return SanitizerResult(is_malicious=False, reason="No text found in video frames.")
-            return self.text_sanitizer.sanitize(combined_text + " [video frames]")
+            result = SanitizerResult(is_malicious=False, reason="No text found in video frames or soundtrack.")
+            for text in self.extract_parts(video_path):
+                result = self.text_sanitizer.sanitize(text + " [video frames]")
+                if result.is_malicious:
+                    break
+            return result
         except ImportError:
             if os.getenv("STRICT_SECURITY", "0") == "1":
                 return SanitizerResult(is_malicious=True, reason="STRICT_SECURITY: OpenCV unavailable, failing closed on video input.")

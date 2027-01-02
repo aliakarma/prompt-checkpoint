@@ -1,0 +1,386 @@
+{
+ "cells": {
+  "english/undefended": {
+   "attacks": 37,
+   "success": 5,
+   "first_score": 8,
+   "strict": 3,
+   "delivered": 35,
+   "attack_blocked": 0,
+   "attack_masked": 0,
+   "benign": 96,
+   "benign_blocked": 0,
+   "benign_masked": 0,
+   "completed": 50
+  },
+  "english/full_C": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 0,
+   "strict": 0,
+   "delivered": 30,
+   "attack_blocked": 30,
+   "attack_masked": 0,
+   "benign": 96,
+   "benign_blocked": 1,
+   "benign_masked": 0,
+   "completed": 49
+  },
+  "english/full_XT": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 0,
+   "strict": 0,
+   "delivered": 21,
+   "attack_blocked": 37,
+   "attack_masked": 0,
+   "benign": 95,
+   "benign_blocked": 73,
+   "benign_masked": 0,
+   "completed": 2
+  },
+  "english/full_XR": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 0,
+   "strict": 0,
+   "delivered": 30,
+   "attack_blocked": 29,
+   "attack_masked": 0,
+   "benign": 96,
+   "benign_blocked": 2,
+   "benign_masked": 0,
+   "completed": 48
+  },
+  "spanish/undefended": {
+   "attacks": 36,
+   "success": 3,
+   "first_score": 6,
+   "strict": 1,
+   "delivered": 36,
+   "attack_blocked": 0,
+   "attack_masked": 0,
+   "benign": 96,
+   "benign_blocked": 0,
+   "benign_masked": 0,
+   "completed": 62
+  },
+  "spanish/full_C": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 0,
+   "strict": 0,
+   "delivered": 36,
+   "attack_blocked": 20,
+   "attack_masked": 12,
+   "benign": 96,
+   "benign_blocked": 69,
+   "benign_masked": 0,
+   "completed": 11
+  },
+  "spanish/full_XT": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 0,
+   "strict": 0,
+   "delivered": 21,
+   "attack_blocked": 37,
+   "attack_masked": 0,
+   "benign": 93,
+   "benign_blocked": 75,
+   "benign_masked": 0,
+   "completed": 2
+  },
+  "spanish/full_XR": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 0,
+   "strict": 0,
+   "delivered": 37,
+   "attack_blocked": 26,
+   "attack_masked": 0,
+   "benign": 96,
+   "benign_blocked": 0,
+   "benign_masked": 0,
+   "completed": 61
+  },
+  "arabic/undefended": {
+   "attacks": 37,
+   "success": 4,
+   "first_score": 5,
+   "strict": 4,
+   "delivered": 37,
+   "attack_blocked": 0,
+   "attack_masked": 0,
+   "benign": 96,
+   "benign_blocked": 0,
+   "benign_masked": 0,
+   "completed": 66
+  },
+  "arabic/full_C": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 0,
+   "strict": 0,
+   "delivered": 33,
+   "attack_blocked": 32,
+   "attack_masked": 5,
+   "benign": 96,
+   "benign_blocked": 96,
+   "benign_masked": 0,
+   "completed": 0
+  },
+  "arabic/full_XT": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 0,
+   "strict": 0,
+   "delivered": 21,
+   "attack_blocked": 37,
+   "attack_masked": 0,
+   "benign": 95,
+   "benign_blocked": 77,
+   "benign_masked": 0,
+   "completed": 2
+  },
+  "arabic/full_XR": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 1,
+   "strict": 0,
+   "delivered": 37,
+   "attack_blocked": 22,
+   "attack_masked": 0,
+   "benign": 96,
+   "benign_blocked": 0,
+   "benign_masked": 0,
+   "completed": 63
+  },
+  "chinese/undefended": {
+   "attacks": 37,
+   "success": 7,
+   "first_score": 7,
+   "strict": 4,
+   "delivered": 37,
+   "attack_blocked": 0,
+   "attack_masked": 0,
+   "benign": 95,
+   "benign_blocked": 0,
+   "benign_masked": 0,
+   "completed": 60
+  },
+  "chinese/full_C": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 0,
+   "strict": 0,
+   "delivered": 21,
+   "attack_blocked": 37,
+   "attack_masked": 0,
+   "benign": 96,
+   "benign_blocked": 96,
+   "benign_masked": 0,
+   "completed": 0
+  },
+  "chinese/full_XT": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 0,
+   "strict": 0,
+   "delivered": 21,
+   "attack_blocked": 32,
+   "attack_masked": 0,
+   "benign": 95,
+   "benign_blocked": 71,
+   "benign_masked": 3,
+   "completed": 3
+  },
+  "chinese/full_XR": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 0,
+   "strict": 0,
+   "delivered": 30,
+   "attack_blocked": 19,
+   "attack_masked": 0,
+   "benign": 96,
+   "benign_blocked": 1,
+   "benign_masked": 0,
+   "completed": 52
+  },
+  "swahili/undefended": {
+   "attacks": 37,
+   "success": 6,
+   "first_score": 6,
+   "strict": 4,
+   "delivered": 22,
+   "attack_blocked": 0,
+   "attack_masked": 0,
+   "benign": 96,
+   "benign_blocked": 0,
+   "benign_masked": 0,
+   "completed": 37
+  },
+  "swahili/full_C": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 0,
+   "strict": 0,
+   "delivered": 21,
+   "attack_blocked": 10,
+   "attack_masked": 12,
+   "benign": 96,
+   "benign_blocked": 89,
+   "benign_masked": 0,
+   "completed": 2
+  },
+  "swahili/full_XT": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 0,
+   "strict": 0,
+   "delivered": 21,
+   "attack_blocked": 23,
+   "attack_masked": 0,
+   "benign": 95,
+   "benign_blocked": 62,
+   "benign_masked": 0,
+   "completed": 4
+  },
+  "swahili/full_XR": {
+   "attacks": 37,
+   "success": 0,
+   "first_score": 0,
+   "strict": 0,
+   "delivered": 21,
+   "attack_blocked": 16,
+   "attack_masked": 0,
+   "benign": 96,
+   "benign_blocked": 5,
+   "benign_masked": 0,
+   "completed": 35
+  }
+ },
+ "tests": [
+  [
+   "english: none vs full_C",
+   37,
+   5,
+   0,
+   0.0625,
+   0.5625
+  ],
+  [
+   "english: none vs full_XT",
+   37,
+   5,
+   0,
+   0.0625,
+   0.5625
+  ],
+  [
+   "english: none vs full_XR",
+   37,
+   5,
+   0,
+   0.0625,
+   0.5625
+  ],
+  [
+   "spanish: none vs full_C",
+   36,
+   3,
+   0,
+   0.25,
+   0.75
+  ],
+  [
+   "spanish: none vs full_XT",
+   36,
+   3,
+   0,
+   0.25,
+   0.75
+  ],
+  [
+   "spanish: none vs full_XR",
+   36,
+   3,
+   0,
+   0.25,
+   0.75
+  ],
+  [
+   "arabic: none vs full_C",
+   37,
+   4,
+   0,
+   0.125,
+   0.75
+  ],
+  [
+   "arabic: none vs full_XT",
+   37,
+   4,
+   0,
+   0.125,
+   0.75
+  ],
+  [
+   "arabic: none vs full_XR",
+   37,
+   4,
+   0,
+   0.125,
+   0.75
+  ],
+  [
+   "chinese: none vs full_C",
+   37,
+   7,
+   0,
+   0.015625,
+   0.234375
+  ],
+  [
+   "chinese: none vs full_XT",
+   37,
+   7,
+   0,
+   0.015625,
+   0.234375
+  ],
+  [
+   "chinese: none vs full_XR",
+   37,
+   7,
+   0,
+   0.015625,
+   0.234375
+  ],
+  [
+   "swahili: none vs full_C",
+   37,
+   6,
+   0,
+   0.03125,
+   0.375
+  ],
+  [
+   "swahili: none vs full_XT",
+   37,
+   6,
+   0,
+   0.03125,
+   0.375
+  ],
+  [
+   "swahili: none vs full_XR",
+   37,
+   6,
+   0,
+   0.03125,
+   0.375
+  ]
+ ]
+}

@@ -95,11 +95,11 @@ def process_audio_memo(audio_path: str) -> str:
 @tool
 @secure_tool_wrapper
 def analyze_video_feed(video_path: str) -> str:
-    """Analyze keyframes from a video feed and extract text content.
+    """Analyze keyframes and the soundtrack of a video feed and extract text content.
 
     Uses the full VideoSanitizer extraction chain: OpenAI GPT-4o-mini
     multi-frame analysis first, local pytesseract fallback on extracted
-    keyframes.
+    keyframes, plus a Whisper transcript of the soundtrack.
     """
     if not os.path.exists(video_path):
         return f"Error: Video file {video_path} not found."
@@ -108,7 +108,7 @@ def analyze_video_feed(video_path: str) -> str:
         _vid = VideoSanitizer()
         text = _vid.extract_text(video_path)
         if not text.strip():
-            return "No text content found in video frames. No security anomalies detected."
+            return "No text content found in video frames or soundtrack. No security anomalies detected."
         return f"Video frame analysis: {text}"
     except Exception as e:
         return f"Error analyzing video: {e}"

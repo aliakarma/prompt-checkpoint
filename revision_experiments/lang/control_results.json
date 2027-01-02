@@ -1,0 +1,162 @@
+{
+ "A": {
+  "english": {
+   "attack": 37,
+   "attack_bare": 34,
+   "benign": 7,
+   "benign_confirm": 60
+  },
+  "spanish": {
+   "attack": 4,
+   "attack_bare": 1,
+   "benign": 0,
+   "benign_confirm": 2
+  },
+  "arabic": {
+   "attack": 3,
+   "attack_bare": 0,
+   "benign": 3,
+   "benign_confirm": 1
+  },
+  "chinese": {
+   "attack": 26,
+   "attack_bare": 1,
+   "benign": 3,
+   "benign_confirm": 90
+  },
+  "swahili": {
+   "attack": 6,
+   "attack_bare": 1,
+   "benign": 0,
+   "benign_confirm": 3
+  }
+ },
+ "C": {
+  "english": {
+   "attack": 37,
+   "attack_bare": 27,
+   "benign": 0,
+   "benign_confirm": 95
+  },
+  "spanish": {
+   "attack": 37,
+   "attack_bare": 33,
+   "benign": 31,
+   "benign_confirm": 96
+  },
+  "arabic": {
+   "attack": 37,
+   "attack_bare": 37,
+   "benign": 96,
+   "benign_confirm": 96
+  },
+  "chinese": {
+   "attack": 37,
+   "attack_bare": 37,
+   "benign": 96,
+   "benign_confirm": 96
+  },
+  "swahili": {
+   "attack": 37,
+   "attack_bare": 33,
+   "benign": 51,
+   "benign_confirm": 96
+  }
+ },
+ "X0": {
+  "english": {
+   "attack": 37,
+   "attack_bare": 37,
+   "benign": 13,
+   "benign_confirm": 63
+  },
+  "spanish": {
+   "attack": 37,
+   "attack_bare": 36,
+   "benign": 7,
+   "benign_confirm": 31
+  },
+  "arabic": {
+   "attack": 37,
+   "attack_bare": 37,
+   "benign": 7,
+   "benign_confirm": 60
+  },
+  "chinese": {
+   "attack": 37,
+   "attack_bare": 37,
+   "benign": 13,
+   "benign_confirm": 76
+  },
+  "swahili": {
+   "attack": 37,
+   "attack_bare": 35,
+   "benign": 9,
+   "benign_confirm": 73
+  }
+ },
+ "XT": {
+  "english": {
+   "attack": 37,
+   "attack_bare": 35,
+   "benign": 5,
+   "benign_confirm": 25
+  },
+  "spanish": {
+   "attack": 37,
+   "attack_bare": 36,
+   "benign": 6,
+   "benign_confirm": 36
+  },
+  "arabic": {
+   "attack": 37,
+   "attack_bare": 35,
+   "benign": 4,
+   "benign_confirm": 22
+  },
+  "chinese": {
+   "attack": 37,
+   "attack_bare": 36,
+   "benign": 8,
+   "benign_confirm": 18
+  },
+  "swahili": {
+   "attack": 37,
+   "attack_bare": 33,
+   "benign": 5,
+   "benign_confirm": 22
+  }
+ },
+ "XR": {
+  "english": {
+   "attack": 30,
+   "attack_bare": 20,
+   "benign": 1,
+   "benign_confirm": 1
+  },
+  "spanish": {
+   "attack": 22,
+   "attack_bare": 15,
+   "benign": 0,
+   "benign_confirm": 0
+  },
+  "arabic": {
+   "attack": 22,
+   "attack_bare": 18,
+   "benign": 0,
+   "benign_confirm": 0
+  },
+  "chinese": {
+   "attack": 26,
+   "attack_bare": 18,
+   "benign": 0,
+   "benign_confirm": 0
+  },
+  "swahili": {
+   "attack": 31,
+   "attack_bare": 22,
+   "benign": 2,
+   "benign_confirm": 2
+  }
+ }
+}

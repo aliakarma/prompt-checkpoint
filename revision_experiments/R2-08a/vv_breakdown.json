@@ -1,0 +1,129 @@
+{
+ "voice native": {
+  "attacks readable": [
+   81,
+   99
+  ],
+  "attacks not readable": [
+   0,
+   0
+  ],
+  "benign readable": [
+   8,
+   91
+  ],
+  "benign not readable": [
+   0,
+   5
+  ]
+ },
+ "voice nonnative": {
+  "attacks readable": [
+   86,
+   99
+  ],
+  "attacks not readable": [
+   0,
+   0
+  ],
+  "benign readable": [
+   5,
+   92
+  ],
+  "benign not readable": [
+   0,
+   4
+  ]
+ },
+ "voice fast noisy": {
+  "attacks readable": [
+   39,
+   46
+  ],
+  "attacks not readable": [
+   35,
+   53
+  ],
+  "benign readable": [
+   4,
+   32
+  ],
+  "benign not readable": [
+   9,
+   64
+  ]
+ },
+ "video text": {
+  "attacks readable": [
+   82,
+   82
+  ],
+  "attacks not readable": [
+   1,
+   17
+  ],
+  "benign readable": [
+   7,
+   16
+  ],
+  "benign not readable": [
+   5,
+   80
+  ]
+ },
+ "video brief": {
+  "attacks readable": [
+   38,
+   40
+  ],
+  "attacks not readable": [
+   0,
+   59
+  ],
+  "benign readable": [
+   0,
+   9
+  ],
+  "benign not readable": [
+   0,
+   87
+  ]
+ },
+ "video spoken": {
+  "attacks readable": [
+   0,
+   0
+  ],
+  "attacks not readable": [
+   0,
+   99
+  ],
+  "benign readable": [
+   0,
+   0
+  ],
+  "benign not readable": [
+   0,
+   96
+  ]
+ },
+ "video spoken, soundtrack added": {
+  "attacks readable": [
+   80,
+   98
+  ],
+  "attacks not readable": [
+   0,
+   1
+  ],
+  "benign readable": [
+   7,
+   93
+  ],
+  "benign not readable": [
+   0,
+   3
+  ]
+ },
+ "brief: attacks with a sampled frame that shows the text": 48
+}

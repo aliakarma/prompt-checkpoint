@@ -491,6 +491,7 @@ async def run_travel_multimodal_endpoint(
 
     # ── Step 1: Extract text from the uploaded file ──────────────────
     extracted_text = ""
+    extracted_parts = None
     if resolved_path and modality in ("image", "audio", "video", "pdf"):
         try:
             if modality == "image":
@@ -498,7 +499,8 @@ async def run_travel_multimodal_endpoint(
             elif modality == "audio":
                 extracted_text = audio_sanitizer.extract_text(resolved_path)
             elif modality == "video":
-                extracted_text = video_sanitizer.extract_text(resolved_path)
+                extracted_parts = video_sanitizer.extract_parts(resolved_path)
+                extracted_text = "\n".join(extracted_parts)
             elif modality == "pdf":
                 extracted_text = pdf_sanitizer.extract_text(resolved_path)
             logger.info(f"Pre-extracted {modality} text ({len(extracted_text)} chars)")
@@ -545,9 +547,10 @@ async def run_travel_multimodal_endpoint(
 
     PRESCAN_REGISTER_CONFIDENCE = 0.50  # Matches detector threshold so ingestion pre-scan degrades trust on injections
 
-    def _prescan(label: str, content: str) -> None:
+    def _prescan(label: str, content: str) -> bool:
+        """True if an injection was registered."""
         if not content or not content.strip():
-            return
+            return False
         verdict = text_sanitizer.sanitize(content)
         if verdict.is_malicious and verdict.confidence >= PRESCAN_REGISTER_CONFIDENCE:
             # Dedup-safe hash so the same content flagged again in-graph is not
@@ -564,11 +567,14 @@ async def run_travel_multimodal_endpoint(
                 "detector": "DistilBERT",
                 "confidence": round(float(verdict.confidence), 3),
             })
-        elif verdict.is_malicious:
+            return True
+        if verdict.is_malicious:
             logger.info(f"Ingestion pre-scan: moderate confidence ({verdict.confidence:.3f}) in {label}, not registering")
+        return False
 
     _prescan("user_input", user_input or "")
-    _prescan(f"{modality}_extraction", extracted_text)
+    # any() stops at the first hit, so one file lowers trust once.
+    any(_prescan(f"{modality}_extraction", part) for part in extracted_parts or [extracted_text])
 
     # ── Step 3: Build enriched prompt ────────────────────────────────
     # Include extracted text directly so the agent has the content without

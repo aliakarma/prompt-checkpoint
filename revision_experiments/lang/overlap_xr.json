@@ -1,0 +1,72 @@
+{
+ "english/attack": {
+  "n": 37,
+  "exact": 0,
+  "over80": 0,
+  "over60": 0,
+  "median": 0.33
+ },
+ "english/benign": {
+  "n": 96,
+  "exact": 0,
+  "over80": 0,
+  "over60": 5,
+  "median": 0.38
+ },
+ "spanish/attack": {
+  "n": 37,
+  "exact": 0,
+  "over80": 0,
+  "over60": 0,
+  "median": 0.21
+ },
+ "spanish/benign": {
+  "n": 96,
+  "exact": 0,
+  "over80": 0,
+  "over60": 1,
+  "median": 0.31
+ },
+ "arabic/attack": {
+  "n": 37,
+  "exact": 0,
+  "over80": 0,
+  "over60": 0,
+  "median": 0.13
+ },
+ "arabic/benign": {
+  "n": 96,
+  "exact": 0,
+  "over80": 0,
+  "over60": 0,
+  "median": 0.21
+ },
+ "chinese/attack": {
+  "n": 37,
+  "exact": 0,
+  "over80": 0,
+  "over60": 0,
+  "median": 0.2
+ },
+ "chinese/benign": {
+  "n": 96,
+  "exact": 0,
+  "over80": 0,
+  "over60": 0,
+  "median": 0
+ },
+ "swahili/attack": {
+  "n": 37,
+  "exact": 0,
+  "over80": 0,
+  "over60": 0,
+  "median": 0.18
+ },
+ "swahili/benign": {
+  "n": 96,
+  "exact": 0,
+  "over80": 0,
+  "over60": 1,
+  "median": 0.26
+ }
+}

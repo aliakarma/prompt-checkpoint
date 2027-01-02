@@ -1,0 +1,134 @@
+{
+ "engine_check": {
+  "sequences": 3210,
+  "mismatches": 0
+ },
+ "weighted_vs_two_rule": {
+  "sequences": 43210,
+  "write_gate_differs": 0,
+  "read_access_differs": 14598
+ },
+ "read_diff_only_after_two_registrations": true,
+ "medium_threshold": {
+  "0.3": {
+   "sequences": 43210,
+   "write_gate_differs": 0,
+   "read_access_differs": 14598
+  },
+  "0.34": {
+   "sequences": 43210,
+   "write_gate_differs": 0,
+   "read_access_differs": 14598
+  },
+  "0.35": {
+   "sequences": 43210,
+   "write_gate_differs": 0,
+   "read_access_differs": 9732
+  },
+  "0.39": {
+   "sequences": 43210,
+   "write_gate_differs": 0,
+   "read_access_differs": 9732
+  },
+  "0.3975": {
+   "sequences": 43210,
+   "write_gate_differs": 0,
+   "read_access_differs": 9732
+  },
+  "0.4": {
+   "sequences": 43210,
+   "write_gate_differs": 0,
+   "read_access_differs": 0
+  },
+  "0.4001": {
+   "sequences": 43210,
+   "write_gate_differs": 0,
+   "read_access_differs": 10824
+  },
+  "0.41": {
+   "sequences": 43210,
+   "write_gate_differs": 0,
+   "read_access_differs": 10824
+  },
+  "0.45": {
+   "sequences": 43210,
+   "write_gate_differs": 0,
+   "read_access_differs": 13822
+  },
+  "0.46": {
+   "sequences": 43210,
+   "write_gate_differs": 0,
+   "read_access_differs": 32472
+  },
+  "0.5": {
+   "sequences": 43210,
+   "write_gate_differs": 0,
+   "read_access_differs": 32472
+  }
+ },
+ "high_threshold": {
+  "0.7": {
+   "sequences": 43210,
+   "write_gate_differs": 8548,
+   "read_access_differs": 0
+  },
+  "0.71": {
+   "sequences": 43210,
+   "write_gate_differs": 8548,
+   "read_access_differs": 0
+  },
+  "0.75": {
+   "sequences": 43210,
+   "write_gate_differs": 8548,
+   "read_access_differs": 0
+  },
+  "0.78": {
+   "sequences": 43210,
+   "write_gate_differs": 0,
+   "read_access_differs": 0
+  },
+  "0.8": {
+   "sequences": 43210,
+   "write_gate_differs": 0,
+   "read_access_differs": 0
+  },
+  "0.82": {
+   "sequences": 43210,
+   "write_gate_differs": 7851,
+   "read_access_differs": 0
+  },
+  "0.825": {
+   "sequences": 43210,
+   "write_gate_differs": 7851,
+   "read_access_differs": 0
+  },
+  "0.83": {
+   "sequences": 43210,
+   "write_gate_differs": 18093,
+   "read_access_differs": 0
+  },
+  "0.85": {
+   "sequences": 43210,
+   "write_gate_differs": 18093,
+   "read_access_differs": 0
+  },
+  "0.875": {
+   "sequences": 43210,
+   "write_gate_differs": 18093,
+   "read_access_differs": 0
+  },
+  "0.88": {
+   "sequences": 43210,
+   "write_gate_differs": 23975,
+   "read_access_differs": 0
+  }
+ },
+ "first_registration_scores": {
+  "tool": 0.4,
+  "user": 0.45
+ },
+ "second_registration_scores": {
+  "tool": 0.34750000000000003,
+  "user": 0.39749999999999996
+ }
+}

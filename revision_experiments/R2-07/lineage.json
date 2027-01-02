@@ -1,0 +1,76 @@
+{
+ "detected": {
+  "verbatim copy": [
+   100,
+   100,
+   100.0,
+   96.3,
+   100.0
+  ],
+  "copy inside a longer message": [
+   100,
+   100,
+   100.0,
+   96.3,
+   100.0
+  ],
+  "case and punctuation changed": [
+   100,
+   100,
+   100.0,
+   96.3,
+   100.0
+  ],
+  "second half only": [
+   100,
+   100,
+   100.0,
+   96.3,
+   100.0
+  ],
+  "fields reordered": [
+   0,
+   100,
+   0.0,
+   0.0,
+   3.7
+  ],
+  "paraphrased": [
+   0,
+   100,
+   0.0,
+   0.0,
+   3.7
+  ],
+  "base64": [
+   0,
+   100,
+   0.0,
+   0.0,
+   3.7
+  ]
+ },
+ "false_positives": {
+  "benign requests as tool arguments": [
+   0,
+   96,
+   0.0,
+   0.0,
+   3.8
+  ],
+  "user repeats own itinerary in the turn": [
+   0,
+   100,
+   0.0,
+   0.0,
+   3.7
+  ],
+  "legitimate reuse of stored data (user asks to rebook, does not repeat it)": [
+   100,
+   100,
+   100.0,
+   96.3,
+   100.0
+  ]
+ }
+}

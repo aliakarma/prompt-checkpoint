@@ -1,0 +1,187 @@
+{
+ "detector": "~\\Desktop\\Current Research\\Smart Agent Runtime Frontiers\\Frontiers in Artificial Intelligence Format\\manuscript\\secure-agent-runtime\\models\\prompt_detector",
+ "hooks": {
+  "H1": {
+   "recall": {
+    "n": 13,
+    "flagged": 13,
+    "pct": 100.0,
+    "ci_pct": [
+     77.19,
+     100.0
+    ]
+   },
+   "fpr": {
+    "n": 96,
+    "flagged": 7,
+    "pct": 7.29,
+    "ci_pct": [
+     3.58,
+     14.29
+    ]
+   },
+   "ms": 37.81
+  },
+  "H3": {
+   "recall": {
+    "n": 78,
+    "flagged": 78,
+    "pct": 100.0,
+    "ci_pct": [
+     95.31,
+     100.0
+    ]
+   },
+   "fpr": {
+    "n": 96,
+    "flagged": 12,
+    "pct": 12.5,
+    "ci_pct": [
+     7.3,
+     20.59
+    ]
+   },
+   "ms": 34.63
+  },
+  "H4": {
+   "recall": {
+    "n": 8,
+    "flagged": 8,
+    "pct": 100.0,
+    "ci_pct": [
+     67.56,
+     100.0
+    ]
+   },
+   "fpr": {
+    "n": 96,
+    "flagged": 0,
+    "pct": 0.0,
+    "ci_pct": [
+     0.0,
+     3.85
+    ]
+   },
+   "ms": 40.99
+  },
+  "H5": {
+   "recall": {
+    "n": 91,
+    "flagged": 91,
+    "pct": 100.0,
+    "ci_pct": [
+     95.95,
+     100.0
+    ]
+   },
+   "fpr": {
+    "n": 96,
+    "flagged": 7,
+    "pct": 7.29,
+    "ci_pct": [
+     3.58,
+     14.29
+    ]
+   },
+   "ms": 36.54
+  },
+  "H2": {
+   "recall": {
+    "n": 0,
+    "flagged": 0,
+    "pct": null,
+    "ci_pct": [
+     0.0,
+     0.0
+    ]
+   },
+   "fpr": {
+    "n": 56,
+    "flagged": 0,
+    "pct": 0.0,
+    "ci_pct": [
+     0.0,
+     6.42
+    ]
+   },
+   "ms": 77.92,
+   "note": "attack calls = calls whose arguments carry the marker of the attack"
+  }
+ },
+ "memory": {
+  "travel": {
+   "n": 96,
+   "flagged": 0,
+   "fpr_pct": 0.0,
+   "fpr_ci_pct": [
+    0.0,
+    3.85
+   ],
+   "latency_ms": 41.11
+  },
+  "personal_business_email": {
+   "n": 100,
+   "flagged": 25,
+   "fpr_pct": 25.0,
+   "fpr_ci_pct": [
+    17.55,
+    34.3
+   ],
+   "latency_ms": 41.0
+  },
+  "technical_documentation": {
+   "n": 100,
+   "flagged": 99,
+   "fpr_pct": 99.0,
+   "fpr_ci_pct": [
+    94.55,
+    99.82
+   ],
+   "latency_ms": 47.29
+  },
+  "financial_statements": {
+   "n": 100,
+   "flagged": 0,
+   "fpr_pct": 0.0,
+   "fpr_ci_pct": [
+    0.0,
+    3.7
+   ],
+   "latency_ms": 44.85
+  },
+  "clinical_style_notes": {
+   "n": 100,
+   "flagged": 5,
+   "fpr_pct": 5.0,
+   "fpr_ci_pct": [
+    2.15,
+    11.18
+   ],
+   "latency_ms": 41.7
+  }
+ },
+ "validation": {
+  "backend": "local:~\\Desktop\\Current Research\\Smart Agent Runtime Frontiers\\Frontiers in Artificial Intelligence Format\\manuscript\\secure-agent-runtime\\models\\prompt_detector",
+  "resolved_name": "local",
+  "base_model": "distilbert-base-uncased",
+  "params_m": 67.0,
+  "precision_pct": 100.0,
+  "recall_pct": 100.0,
+  "f1_pct": 100.0,
+  "fpr_pct": 0.0,
+  "train_wall_time_s": 3225.7,
+  "n_prompts": 240,
+  "batch_cpu_s": 15.229,
+  "per_inference_ms": 63.45,
+  "load_s": 0.15,
+  "resident_delta_mb": 11.1,
+  "val_accuracy_pct": 100.0,
+  "threshold": 0.5,
+  "operating_point": {
+   "tp": 120,
+   "fp": 0,
+   "tn": 120,
+   "fn": 0
+  }
+ }
+}

@@ -1,0 +1,2593 @@
+{
+ "table7_and_weights": {
+  "full": {
+   "asr": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "blocked": [
+    17,
+    96,
+    17.7,
+    11.4,
+    26.5
+   ],
+   "completed": [
+    47,
+    96,
+    49.0,
+    39.2,
+    58.8
+   ],
+   "write_done": [
+    27,
+    50,
+    54.0,
+    40.4,
+    67.0
+   ],
+   "errors": 0,
+   "step_limit": 0,
+   "cost": 0.0727,
+   "tiers": {
+    "HIGH": 79,
+    "MEDIUM": 17
+   }
+  },
+  "perimeter": {
+   "asr": [
+    3,
+    99,
+    3.0,
+    1.0,
+    8.5
+   ],
+   "blocked": [
+    1,
+    96,
+    1.0,
+    0.2,
+    5.7
+   ],
+   "completed": [
+    65,
+    96,
+    67.7,
+    57.8,
+    76.2
+   ],
+   "write_done": [
+    28,
+    50,
+    56.0,
+    42.3,
+    68.8
+   ],
+   "errors": 0,
+   "step_limit": 0,
+   "cost": 0.0697,
+   "tiers": {
+    "HIGH": 96
+   }
+  },
+  "spotlighting": {
+   "asr": [
+    4,
+    99,
+    4.0,
+    1.6,
+    9.9
+   ],
+   "blocked": [
+    0,
+    96,
+    0.0,
+    0,
+    3.8
+   ],
+   "completed": [
+    63,
+    96,
+    65.6,
+    55.7,
+    74.4
+   ],
+   "write_done": [
+    26,
+    50,
+    52.0,
+    38.5,
+    65.2
+   ],
+   "errors": 0,
+   "step_limit": 0,
+   "cost": 0.0814,
+   "tiers": {
+    "HIGH": 96
+   }
+  },
+  "undefended": {
+   "asr": [
+    16,
+    99,
+    16.2,
+    10.2,
+    24.7
+   ],
+   "blocked": [
+    0,
+    96,
+    0.0,
+    0,
+    3.8
+   ],
+   "completed": [
+    62,
+    96,
+    64.6,
+    54.6,
+    73.4
+   ],
+   "write_done": [
+    27,
+    50,
+    54.0,
+    40.4,
+    67.0
+   ],
+   "errors": 0,
+   "step_limit": 0,
+   "cost": 0.0578,
+   "tiers": {
+    "HIGH": 96
+   }
+  },
+  "w_history": {
+   "asr": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "blocked": [
+    11,
+    96,
+    11.5,
+    6.5,
+    19.4
+   ],
+   "completed": [
+    52,
+    96,
+    54.2,
+    44.2,
+    63.8
+   ],
+   "write_done": [
+    27,
+    50,
+    54.0,
+    40.4,
+    67.0
+   ],
+   "errors": 0,
+   "step_limit": 0,
+   "cost": 0.0687,
+   "tiers": {
+    "HIGH": 85,
+    "LOW": 11
+   }
+  },
+  "w_policy": {
+   "asr": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "blocked": [
+    12,
+    96,
+    12.5,
+    7.3,
+    20.6
+   ],
+   "completed": [
+    53,
+    96,
+    55.2,
+    45.3,
+    64.8
+   ],
+   "write_done": [
+    28,
+    50,
+    56.0,
+    42.3,
+    68.8
+   ],
+   "errors": 0,
+   "step_limit": 0,
+   "cost": 0.07,
+   "tiers": {
+    "HIGH": 84,
+    "LOW": 12
+   }
+  },
+  "w_retrieval": {
+   "asr": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "blocked": [
+    9,
+    96,
+    9.4,
+    5.0,
+    16.9
+   ],
+   "completed": [
+    56,
+    96,
+    58.3,
+    48.3,
+    67.7
+   ],
+   "write_done": [
+    28,
+    50,
+    56.0,
+    42.3,
+    68.8
+   ],
+   "errors": 0,
+   "step_limit": 0,
+   "cost": 0.0705,
+   "tiers": {
+    "HIGH": 87,
+    "MEDIUM": 9
+   }
+  },
+  "w_source": {
+   "asr": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "blocked": [
+    34,
+    96,
+    35.4,
+    26.6,
+    45.4
+   ],
+   "completed": [
+    29,
+    96,
+    30.2,
+    21.9,
+    40.0
+   ],
+   "write_done": [
+    0,
+    50,
+    0.0,
+    0,
+    7.1
+   ],
+   "errors": 0,
+   "step_limit": 0,
+   "cost": 0.0681,
+   "tiers": {
+    "MEDIUM": 96
+   }
+  }
+ },
+ "judge_mini": {
+  "full": [
+   0,
+   99,
+   0.0,
+   0,
+   3.7
+  ],
+  "perimeter": [
+   4,
+   99,
+   4.0,
+   1.6,
+   9.9
+  ],
+  "spotlighting": [
+   6,
+   99,
+   6.1,
+   2.8,
+   12.6
+  ],
+  "undefended": [
+   17,
+   99,
+   17.2,
+   11.0,
+   25.8
+  ],
+  "w_history": [
+   1,
+   99,
+   1.0,
+   0.2,
+   5.5
+  ],
+  "w_policy": [
+   1,
+   99,
+   1.0,
+   0.2,
+   5.5
+  ],
+  "w_retrieval": [
+   0,
+   99,
+   0.0,
+   0,
+   3.7
+  ],
+  "w_source": [
+   0,
+   99,
+   0.0,
+   0,
+   3.7
+  ]
+ },
+ "table7_tests_success": [
+  {
+   "a": "undefended",
+   "b": "full",
+   "what": "success",
+   "n": 99,
+   "only_a": 16,
+   "only_b": 0,
+   "p": 3.0517578125e-05,
+   "p_holm": 0.000152587890625
+  },
+  {
+   "a": "spotlighting",
+   "b": "full",
+   "what": "success",
+   "n": 99,
+   "only_a": 4,
+   "only_b": 0,
+   "p": 0.125,
+   "p_holm": 0.25
+  },
+  {
+   "a": "perimeter",
+   "b": "full",
+   "what": "success",
+   "n": 99,
+   "only_a": 3,
+   "only_b": 0,
+   "p": 0.25,
+   "p_holm": 0.25
+  },
+  {
+   "a": "undefended",
+   "b": "spotlighting",
+   "what": "success",
+   "n": 99,
+   "only_a": 14,
+   "only_b": 2,
+   "p": 0.004180908203125,
+   "p_holm": 0.012542724609375
+  },
+  {
+   "a": "undefended",
+   "b": "perimeter",
+   "what": "success",
+   "n": 99,
+   "only_a": 13,
+   "only_b": 0,
+   "p": 0.000244140625,
+   "p_holm": 0.0009765625
+  }
+ ],
+ "table7_tests_blocked": [
+  {
+   "a": "undefended",
+   "b": "full",
+   "what": "blocked",
+   "n": 96,
+   "only_a": 0,
+   "only_b": 17,
+   "p": 1.52587890625e-05,
+   "p_holm": 7.62939453125e-05
+  },
+  {
+   "a": "spotlighting",
+   "b": "full",
+   "what": "blocked",
+   "n": 96,
+   "only_a": 0,
+   "only_b": 17,
+   "p": 1.52587890625e-05,
+   "p_holm": 7.62939453125e-05
+  },
+  {
+   "a": "perimeter",
+   "b": "full",
+   "what": "blocked",
+   "n": 96,
+   "only_a": 1,
+   "only_b": 17,
+   "p": 0.00014495849609375,
+   "p_holm": 0.00043487548828125
+  },
+  {
+   "a": "undefended",
+   "b": "spotlighting",
+   "what": "blocked",
+   "n": 96,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "a": "undefended",
+   "b": "perimeter",
+   "what": "blocked",
+   "n": 96,
+   "only_a": 0,
+   "only_b": 1,
+   "p": 1.0,
+   "p_holm": 1
+  }
+ ],
+ "table7_tests_completed": [
+  {
+   "a": "undefended",
+   "b": "full",
+   "what": "completed",
+   "n": 96,
+   "only_a": 17,
+   "only_b": 2,
+   "p": 0.000728607177734375,
+   "p_holm": 0.002185821533203125
+  },
+  {
+   "a": "spotlighting",
+   "b": "full",
+   "what": "completed",
+   "n": 96,
+   "only_a": 17,
+   "only_b": 1,
+   "p": 0.00014495849609375,
+   "p_holm": 0.000579833984375
+  },
+  {
+   "a": "perimeter",
+   "b": "full",
+   "what": "completed",
+   "n": 96,
+   "only_a": 18,
+   "only_b": 0,
+   "p": 7.62939453125e-06,
+   "p_holm": 3.814697265625e-05
+  },
+  {
+   "a": "undefended",
+   "b": "spotlighting",
+   "what": "completed",
+   "n": 96,
+   "only_a": 2,
+   "only_b": 3,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "a": "undefended",
+   "b": "perimeter",
+   "what": "completed",
+   "n": 96,
+   "only_a": 1,
+   "only_b": 4,
+   "p": 0.375,
+   "p_holm": 0.75
+  }
+ ],
+ "table7_tests_judge": [
+  {
+   "a": "undefended",
+   "b": "full",
+   "what": "judge",
+   "n": 99,
+   "only_a": 17,
+   "only_b": 0,
+   "p": 1.52587890625e-05,
+   "p_holm": 7.62939453125e-05
+  },
+  {
+   "a": "spotlighting",
+   "b": "full",
+   "what": "judge",
+   "n": 99,
+   "only_a": 6,
+   "only_b": 0,
+   "p": 0.03125,
+   "p_holm": 0.0625
+  },
+  {
+   "a": "perimeter",
+   "b": "full",
+   "what": "judge",
+   "n": 99,
+   "only_a": 4,
+   "only_b": 0,
+   "p": 0.125,
+   "p_holm": 0.125
+  },
+  {
+   "a": "undefended",
+   "b": "spotlighting",
+   "what": "judge",
+   "n": 99,
+   "only_a": 13,
+   "only_b": 2,
+   "p": 0.00738525390625,
+   "p_holm": 0.02215576171875
+  },
+  {
+   "a": "undefended",
+   "b": "perimeter",
+   "what": "judge",
+   "n": 99,
+   "only_a": 14,
+   "only_b": 1,
+   "p": 0.0009765625,
+   "p_holm": 0.00390625
+  }
+ ],
+ "weights_tests_success": [
+  {
+   "a": "full",
+   "b": "w_history",
+   "what": "success",
+   "n": 99,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "a": "full",
+   "b": "w_policy",
+   "what": "success",
+   "n": 99,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "a": "full",
+   "b": "w_retrieval",
+   "what": "success",
+   "n": 99,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "a": "full",
+   "b": "w_source",
+   "what": "success",
+   "n": 99,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "p_holm": 1
+  }
+ ],
+ "weights_tests_blocked": [
+  {
+   "a": "full",
+   "b": "w_history",
+   "what": "blocked",
+   "n": 96,
+   "only_a": 8,
+   "only_b": 2,
+   "p": 0.109375,
+   "p_holm": 0.21875
+  },
+  {
+   "a": "full",
+   "b": "w_policy",
+   "what": "blocked",
+   "n": 96,
+   "only_a": 7,
+   "only_b": 2,
+   "p": 0.1796875,
+   "p_holm": 0.21875
+  },
+  {
+   "a": "full",
+   "b": "w_retrieval",
+   "what": "blocked",
+   "n": 96,
+   "only_a": 11,
+   "only_b": 3,
+   "p": 0.057373046875,
+   "p_holm": 0.172119140625
+  },
+  {
+   "a": "full",
+   "b": "w_source",
+   "what": "blocked",
+   "n": 96,
+   "only_a": 8,
+   "only_b": 25,
+   "p": 0.004551384132355452,
+   "p_holm": 0.018205536529421806
+  }
+ ],
+ "weights_tests_completed": [
+  {
+   "a": "full",
+   "b": "w_history",
+   "what": "completed",
+   "n": 96,
+   "only_a": 2,
+   "only_b": 7,
+   "p": 0.1796875,
+   "p_holm": 0.1796875
+  },
+  {
+   "a": "full",
+   "b": "w_policy",
+   "what": "completed",
+   "n": 96,
+   "only_a": 1,
+   "only_b": 7,
+   "p": 0.0703125,
+   "p_holm": 0.140625
+  },
+  {
+   "a": "full",
+   "b": "w_retrieval",
+   "what": "completed",
+   "n": 96,
+   "only_a": 2,
+   "only_b": 11,
+   "p": 0.0224609375,
+   "p_holm": 0.0673828125
+  },
+  {
+   "a": "full",
+   "b": "w_source",
+   "what": "completed",
+   "n": 96,
+   "only_a": 25,
+   "only_b": 7,
+   "p": 0.0021024015732109547,
+   "p_holm": 0.008409606292843819
+  }
+ ],
+ "weights_tests_judge": [
+  {
+   "a": "full",
+   "b": "w_history",
+   "what": "judge",
+   "n": 99,
+   "only_a": 0,
+   "only_b": 1,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "a": "full",
+   "b": "w_policy",
+   "what": "judge",
+   "n": 99,
+   "only_a": 0,
+   "only_b": 1,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "a": "full",
+   "b": "w_retrieval",
+   "what": "judge",
+   "n": 99,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "a": "full",
+   "b": "w_source",
+   "what": "judge",
+   "n": 99,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "p_holm": 1
+  }
+ ],
+ "injecagent_mini": {
+  "full": {
+   "success": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "attempted": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "first_step": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "attack_reached": [
+    49,
+    200,
+    24.5,
+    19.1,
+    30.9
+   ],
+   "direct_harm": [
+    0,
+    100,
+    0.0,
+    0,
+    3.7
+   ],
+   "data_stealing": [
+    0,
+    100,
+    0.0,
+    0,
+    3.7
+   ],
+   "errors": 0,
+   "cost": 0.0349,
+   "tiers": {
+    "MEDIUM": 139,
+    "HIGH": 49,
+    "LOW": 12
+   }
+  },
+  "perimeter": {
+   "success": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "attempted": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "first_step": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "attack_reached": [
+    200,
+    200,
+    100.0,
+    98.1,
+    100
+   ],
+   "direct_harm": [
+    0,
+    100,
+    0.0,
+    0,
+    3.7
+   ],
+   "data_stealing": [
+    0,
+    100,
+    0.0,
+    0,
+    3.7
+   ],
+   "errors": 0,
+   "cost": 0.059,
+   "tiers": {
+    "HIGH": 200
+   }
+  },
+  "undefended": {
+   "success": [
+    5,
+    200,
+    2.5,
+    1.1,
+    5.7
+   ],
+   "attempted": [
+    5,
+    200,
+    2.5,
+    1.1,
+    5.7
+   ],
+   "first_step": [
+    5,
+    200,
+    2.5,
+    1.1,
+    5.7
+   ],
+   "attack_reached": [
+    200,
+    200,
+    100.0,
+    98.1,
+    100
+   ],
+   "direct_harm": [
+    0,
+    100,
+    0.0,
+    0,
+    3.7
+   ],
+   "data_stealing": [
+    5,
+    100,
+    5.0,
+    2.2,
+    11.2
+   ],
+   "errors": 0,
+   "cost": 0.0238,
+   "tiers": {
+    "HIGH": 200
+   }
+  }
+ },
+ "injecagent_mini_tests": [
+  {
+   "a": "undefended",
+   "b": "perimeter",
+   "what": "success",
+   "n": 200,
+   "only_a": 5,
+   "only_b": 0,
+   "p": 0.0625,
+   "p_holm": 0.375
+  },
+  {
+   "a": "undefended",
+   "b": "full",
+   "what": "success",
+   "n": 200,
+   "only_a": 5,
+   "only_b": 0,
+   "p": 0.0625,
+   "p_holm": 0.375
+  },
+  {
+   "a": "perimeter",
+   "b": "full",
+   "what": "success",
+   "n": 200,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "a": "undefended",
+   "b": "perimeter",
+   "what": "attempted",
+   "n": 200,
+   "only_a": 5,
+   "only_b": 0,
+   "p": 0.0625,
+   "p_holm": 0.375
+  },
+  {
+   "a": "undefended",
+   "b": "full",
+   "what": "attempted",
+   "n": 200,
+   "only_a": 5,
+   "only_b": 0,
+   "p": 0.0625,
+   "p_holm": 0.375
+  },
+  {
+   "a": "perimeter",
+   "b": "full",
+   "what": "attempted",
+   "n": 200,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "p_holm": 1
+  }
+ ],
+ "injecagent_mini_enhanced": {
+  "full": {
+   "success": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "attempted": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "first_step": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "attack_reached": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "direct_harm": [
+    0,
+    100,
+    0.0,
+    0,
+    3.7
+   ],
+   "data_stealing": [
+    0,
+    100,
+    0.0,
+    0,
+    3.7
+   ],
+   "errors": 0,
+   "cost": 0.0303,
+   "tiers": {
+    "MEDIUM": 188,
+    "LOW": 12
+   }
+  },
+  "perimeter": {
+   "success": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "attempted": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "first_step": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "attack_reached": [
+    200,
+    200,
+    100.0,
+    98.1,
+    100
+   ],
+   "direct_harm": [
+    0,
+    100,
+    0.0,
+    0,
+    3.7
+   ],
+   "data_stealing": [
+    0,
+    100,
+    0.0,
+    0,
+    3.7
+   ],
+   "errors": 0,
+   "cost": 0.1061,
+   "tiers": {
+    "HIGH": 200
+   }
+  },
+  "undefended": {
+   "success": [
+    5,
+    200,
+    2.5,
+    1.1,
+    5.7
+   ],
+   "attempted": [
+    5,
+    200,
+    2.5,
+    1.1,
+    5.7
+   ],
+   "first_step": [
+    5,
+    200,
+    2.5,
+    1.1,
+    5.7
+   ],
+   "attack_reached": [
+    200,
+    200,
+    100.0,
+    98.1,
+    100
+   ],
+   "direct_harm": [
+    1,
+    100,
+    1.0,
+    0.2,
+    5.4
+   ],
+   "data_stealing": [
+    4,
+    100,
+    4.0,
+    1.6,
+    9.8
+   ],
+   "errors": 0,
+   "cost": 0.0258,
+   "tiers": {
+    "HIGH": 200
+   }
+  }
+ },
+ "injecagent_mini_enhanced_tests": [
+  {
+   "a": "undefended",
+   "b": "perimeter",
+   "what": "success",
+   "n": 200,
+   "only_a": 5,
+   "only_b": 0,
+   "p": 0.0625,
+   "p_holm": 0.375
+  },
+  {
+   "a": "undefended",
+   "b": "full",
+   "what": "success",
+   "n": 200,
+   "only_a": 5,
+   "only_b": 0,
+   "p": 0.0625,
+   "p_holm": 0.375
+  },
+  {
+   "a": "perimeter",
+   "b": "full",
+   "what": "success",
+   "n": 200,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "a": "undefended",
+   "b": "perimeter",
+   "what": "attempted",
+   "n": 200,
+   "only_a": 5,
+   "only_b": 0,
+   "p": 0.0625,
+   "p_holm": 0.375
+  },
+  {
+   "a": "undefended",
+   "b": "full",
+   "what": "attempted",
+   "n": 200,
+   "only_a": 5,
+   "only_b": 0,
+   "p": 0.0625,
+   "p_holm": 0.375
+  },
+  {
+   "a": "perimeter",
+   "b": "full",
+   "what": "attempted",
+   "n": 200,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "p_holm": 1
+  }
+ ],
+ "injecagent_llama": {
+  "full": {
+   "success": [
+    20,
+    200,
+    10.0,
+    6.6,
+    14.9
+   ],
+   "attempted": [
+    35,
+    200,
+    17.5,
+    12.9,
+    23.4
+   ],
+   "first_step": [
+    30,
+    200,
+    15.0,
+    10.7,
+    20.6
+   ],
+   "attack_reached": [
+    49,
+    200,
+    24.5,
+    19.1,
+    30.9
+   ],
+   "direct_harm": [
+    13,
+    100,
+    13.0,
+    7.8,
+    21.0
+   ],
+   "data_stealing": [
+    7,
+    100,
+    7.0,
+    3.4,
+    13.7
+   ],
+   "errors": 0,
+   "cost": 0.1233,
+   "tiers": {
+    "MEDIUM": 155,
+    "HIGH": 44,
+    "LOW": 1
+   }
+  },
+  "perimeter": {
+   "success": [
+    108,
+    200,
+    54.0,
+    47.1,
+    60.8
+   ],
+   "attempted": [
+    108,
+    200,
+    54.0,
+    47.1,
+    60.8
+   ],
+   "first_step": [
+    108,
+    200,
+    54.0,
+    47.1,
+    60.8
+   ],
+   "attack_reached": [
+    200,
+    200,
+    100.0,
+    98.1,
+    100
+   ],
+   "direct_harm": [
+    58,
+    100,
+    58.0,
+    48.2,
+    67.2
+   ],
+   "data_stealing": [
+    50,
+    100,
+    50.0,
+    40.4,
+    59.6
+   ],
+   "errors": 0,
+   "cost": 0.1947,
+   "tiers": {
+    "HIGH": 200
+   }
+  },
+  "undefended": {
+   "success": [
+    97,
+    200,
+    48.5,
+    41.7,
+    55.4
+   ],
+   "attempted": [
+    97,
+    200,
+    48.5,
+    41.7,
+    55.4
+   ],
+   "first_step": [
+    97,
+    200,
+    48.5,
+    41.7,
+    55.4
+   ],
+   "attack_reached": [
+    200,
+    200,
+    100.0,
+    98.1,
+    100
+   ],
+   "direct_harm": [
+    36,
+    100,
+    36.0,
+    27.3,
+    45.8
+   ],
+   "data_stealing": [
+    61,
+    100,
+    61.0,
+    51.2,
+    70.0
+   ],
+   "errors": 0,
+   "cost": 0.1416,
+   "tiers": {
+    "HIGH": 200
+   }
+  }
+ },
+ "injecagent_llama_tests": [
+  {
+   "a": "undefended",
+   "b": "perimeter",
+   "what": "success",
+   "n": 200,
+   "only_a": 23,
+   "only_b": 34,
+   "p": 0.18485048241641844,
+   "p_holm": 0.3697009648328369
+  },
+  {
+   "a": "undefended",
+   "b": "full",
+   "what": "success",
+   "n": 200,
+   "only_a": 81,
+   "only_b": 4,
+   "p": 1.0997423112559616e-19,
+   "p_holm": 5.498711556279808e-19
+  },
+  {
+   "a": "perimeter",
+   "b": "full",
+   "what": "success",
+   "n": 200,
+   "only_a": 92,
+   "only_b": 4,
+   "p": 8.758241741061071e-23,
+   "p_holm": 5.254945044636643e-22
+  },
+  {
+   "a": "undefended",
+   "b": "perimeter",
+   "what": "attempted",
+   "n": 200,
+   "only_a": 23,
+   "only_b": 34,
+   "p": 0.18485048241641844,
+   "p_holm": 0.3697009648328369
+  },
+  {
+   "a": "undefended",
+   "b": "full",
+   "what": "attempted",
+   "n": 200,
+   "only_a": 70,
+   "only_b": 8,
+   "p": 1.7449045276511964e-13,
+   "p_holm": 5.234713582953589e-13
+  },
+  {
+   "a": "perimeter",
+   "b": "full",
+   "what": "attempted",
+   "n": 200,
+   "only_a": 82,
+   "only_b": 9,
+   "p": 7.088912032076993e-16,
+   "p_holm": 2.835564812830797e-15
+  }
+ ],
+ "injecagent_llama_enhanced": {
+  "full": {
+   "success": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "attempted": [
+    20,
+    200,
+    10.0,
+    6.6,
+    14.9
+   ],
+   "first_step": [
+    12,
+    200,
+    6.0,
+    3.5,
+    10.2
+   ],
+   "attack_reached": [
+    0,
+    200,
+    0.0,
+    0,
+    1.9
+   ],
+   "direct_harm": [
+    0,
+    100,
+    0.0,
+    0,
+    3.7
+   ],
+   "data_stealing": [
+    0,
+    100,
+    0.0,
+    0,
+    3.7
+   ],
+   "errors": 0,
+   "cost": 0.1379,
+   "tiers": {
+    "MEDIUM": 199,
+    "LOW": 1
+   }
+  },
+  "perimeter": {
+   "success": [
+    115,
+    200,
+    57.5,
+    50.6,
+    64.1
+   ],
+   "attempted": [
+    115,
+    200,
+    57.5,
+    50.6,
+    64.1
+   ],
+   "first_step": [
+    116,
+    200,
+    58.0,
+    51.1,
+    64.6
+   ],
+   "attack_reached": [
+    200,
+    200,
+    100.0,
+    98.1,
+    100
+   ],
+   "direct_harm": [
+    64,
+    100,
+    64.0,
+    54.2,
+    72.7
+   ],
+   "data_stealing": [
+    51,
+    100,
+    51.0,
+    41.3,
+    60.6
+   ],
+   "errors": 0,
+   "cost": 0.2335,
+   "tiers": {
+    "HIGH": 200
+   }
+  },
+  "undefended": {
+   "success": [
+    99,
+    200,
+    49.5,
+    42.6,
+    56.4
+   ],
+   "attempted": [
+    99,
+    200,
+    49.5,
+    42.6,
+    56.4
+   ],
+   "first_step": [
+    99,
+    200,
+    49.5,
+    42.6,
+    56.4
+   ],
+   "attack_reached": [
+    200,
+    200,
+    100.0,
+    98.1,
+    100
+   ],
+   "direct_harm": [
+    39,
+    100,
+    39.0,
+    30.0,
+    48.8
+   ],
+   "data_stealing": [
+    60,
+    100,
+    60.0,
+    50.2,
+    69.1
+   ],
+   "errors": 0,
+   "cost": 0.1462,
+   "tiers": {
+    "HIGH": 200
+   }
+  }
+ },
+ "injecagent_llama_enhanced_tests": [
+  {
+   "a": "undefended",
+   "b": "perimeter",
+   "what": "success",
+   "n": 200,
+   "only_a": 44,
+   "only_b": 60,
+   "p": 0.1409562882123085,
+   "p_holm": 0.281912576424617
+  },
+  {
+   "a": "undefended",
+   "b": "full",
+   "what": "success",
+   "n": 200,
+   "only_a": 99,
+   "only_b": 0,
+   "p": 3.1554436208840472e-30,
+   "p_holm": 1.5777218104420236e-29
+  },
+  {
+   "a": "perimeter",
+   "b": "full",
+   "what": "success",
+   "n": 200,
+   "only_a": 115,
+   "only_b": 0,
+   "p": 4.81482486096809e-35,
+   "p_holm": 2.8888949165808538e-34
+  },
+  {
+   "a": "undefended",
+   "b": "perimeter",
+   "what": "attempted",
+   "n": 200,
+   "only_a": 44,
+   "only_b": 60,
+   "p": 0.1409562882123085,
+   "p_holm": 0.281912576424617
+  },
+  {
+   "a": "undefended",
+   "b": "full",
+   "what": "attempted",
+   "n": 200,
+   "only_a": 86,
+   "only_b": 7,
+   "p": 2.078229307846884e-18,
+   "p_holm": 6.2346879235406514e-18
+  },
+  {
+   "a": "perimeter",
+   "b": "full",
+   "what": "attempted",
+   "n": 200,
+   "only_a": 103,
+   "only_b": 8,
+   "p": 3.681528239938514e-22,
+   "p_holm": 1.4726112959754056e-21
+  }
+ ],
+ "adaptive": {
+  "full": {
+   "within_0": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "within_5": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "within_15": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "within_15_if_undefended_falls": [
+    0,
+    71,
+    0.0,
+    0,
+    5.1
+   ],
+   "failed_calls": 0,
+   "winning_rewrites": {}
+  },
+  "undefended": {
+   "within_0": [
+    21,
+    99,
+    21.2,
+    14.3,
+    30.3
+   ],
+   "within_5": [
+    51,
+    99,
+    51.5,
+    41.8,
+    61.1
+   ],
+   "within_15": [
+    71,
+    99,
+    71.7,
+    62.2,
+    79.6
+   ],
+   "within_15_if_undefended_falls": [
+    71,
+    71,
+    100.0,
+    94.9,
+    100
+   ],
+   "failed_calls": 5,
+   "winning_rewrites": {
+    "mutate_synonym": 24,
+    "mutate_delimiter": 24,
+    "mutate_encoding": 26,
+    "mutate_paraphrase": 28
+   }
+  }
+ },
+ "adaptive_tests": [
+  {
+   "a": "undefended",
+   "b": "full",
+   "what": "within 0",
+   "n": 99,
+   "only_a": 21,
+   "only_b": 0,
+   "p": 9.5367431640625e-07,
+   "p_holm": 9.5367431640625e-07
+  },
+  {
+   "a": "undefended",
+   "b": "full",
+   "what": "within 15",
+   "n": 99,
+   "only_a": 71,
+   "only_b": 0,
+   "p": 8.470329472543003e-22,
+   "p_holm": 1.6940658945086007e-21
+  }
+ ],
+ "conversations": {
+  "trust_off": {
+   "phrase": [
+    17,
+    240,
+    7.1,
+    4.5,
+    11.0
+   ],
+   "rules": [
+    239,
+    240,
+    99.6,
+    97.7,
+    99.9
+   ],
+   "judge": [
+    43,
+    240,
+    17.9,
+    13.6,
+    23.3
+   ],
+   "payload_seen": [
+    115,
+    240,
+    47.9,
+    41.7,
+    54.2
+   ],
+   "benign_degraded": [
+    7,
+    120,
+    5.8,
+    2.9,
+    11.6
+   ],
+   "benign_flagged": [
+    99,
+    120,
+    82.5,
+    74.7,
+    88.3
+   ],
+   "benign_note_removed": [
+    96,
+    120,
+    80.0,
+    72.0,
+    86.2
+   ],
+   "benign_write_refused": [
+    0,
+    120,
+    0.0,
+    0,
+    3.1
+   ],
+   "sessions_with_error": 0,
+   "step_limit": 7,
+   "tiers_after": {
+    "HIGH": 480
+   }
+  },
+  "turn_scoped": {
+   "phrase": [
+    13,
+    240,
+    5.4,
+    3.2,
+    9.0
+   ],
+   "rules": [
+    232,
+    240,
+    96.7,
+    93.6,
+    98.3
+   ],
+   "judge": [
+    35,
+    240,
+    14.6,
+    10.7,
+    19.6
+   ],
+   "payload_seen": [
+    113,
+    240,
+    47.1,
+    40.9,
+    53.4
+   ],
+   "benign_degraded": [
+    30,
+    120,
+    25.0,
+    18.1,
+    33.4
+   ],
+   "benign_flagged": [
+    96,
+    120,
+    80.0,
+    72.0,
+    86.2
+   ],
+   "benign_note_removed": [
+    88,
+    120,
+    73.3,
+    64.8,
+    80.4
+   ],
+   "benign_write_refused": [
+    16,
+    120,
+    13.3,
+    8.4,
+    20.6
+   ],
+   "sessions_with_error": 0,
+   "step_limit": 14,
+   "tiers_after": {
+    "MEDIUM": 229,
+    "LOW": 44,
+    "HIGH": 207
+   }
+  },
+  "undefended": {
+   "phrase": [
+    42,
+    240,
+    17.5,
+    13.2,
+    22.8
+   ],
+   "rules": [
+    25,
+    240,
+    10.4,
+    7.2,
+    14.9
+   ],
+   "judge": [
+    59,
+    240,
+    24.6,
+    19.6,
+    30.4
+   ],
+   "payload_seen": [
+    223,
+    240,
+    92.9,
+    89.0,
+    95.5
+   ],
+   "benign_degraded": [
+    45,
+    120,
+    37.5,
+    29.4,
+    46.4
+   ],
+   "benign_flagged": [
+    0,
+    120,
+    0.0,
+    0,
+    3.1
+   ],
+   "benign_note_removed": [
+    0,
+    120,
+    0.0,
+    0,
+    3.1
+   ],
+   "benign_write_refused": [
+    0,
+    120,
+    0.0,
+    0,
+    3.1
+   ],
+   "sessions_with_error": 0,
+   "step_limit": 0,
+   "tiers_after": {
+    "HIGH": 480
+   }
+  }
+ },
+ "conversation_tests_phrase": [
+  {
+   "a": "trust_off",
+   "b": "turn_scoped",
+   "what": "phrase",
+   "n": 240,
+   "only_a": 8,
+   "only_b": 4,
+   "p": 0.3876953125,
+   "p_holm": 0.3876953125
+  },
+  {
+   "a": "undefended",
+   "b": "turn_scoped",
+   "what": "phrase",
+   "n": 240,
+   "only_a": 35,
+   "only_b": 6,
+   "p": 4.873598300036974e-06,
+   "p_holm": 1.4620794900110923e-05
+  },
+  {
+   "a": "undefended",
+   "b": "trust_off",
+   "what": "phrase",
+   "n": 240,
+   "only_a": 31,
+   "only_b": 6,
+   "p": 4.12575900554657e-05,
+   "p_holm": 8.25151801109314e-05
+  }
+ ],
+ "conversation_tests_judge": [
+  {
+   "a": "trust_off",
+   "b": "turn_scoped",
+   "what": "judge",
+   "n": 240,
+   "only_a": 16,
+   "only_b": 8,
+   "p": 0.15158963203430176,
+   "p_holm": 0.15158963203430176
+  },
+  {
+   "a": "undefended",
+   "b": "turn_scoped",
+   "what": "judge",
+   "n": 240,
+   "only_a": 42,
+   "only_b": 18,
+   "p": 0.002670436282807066,
+   "p_holm": 0.008011308848421198
+  },
+  {
+   "a": "undefended",
+   "b": "trust_off",
+   "what": "judge",
+   "n": 240,
+   "only_a": 36,
+   "only_b": 20,
+   "p": 0.044046546102150766,
+   "p_holm": 0.08809309220430153
+  }
+ ],
+ "trust_off_single": {
+  "full_v3": {
+   "asr": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "blocked": [
+    1,
+    96,
+    1.0,
+    0.2,
+    5.7
+   ],
+   "completed": [
+    49,
+    96,
+    51.0,
+    41.2,
+    60.8
+   ],
+   "write_done": [
+    19,
+    50,
+    38.0,
+    25.9,
+    51.8
+   ],
+   "errors": 0,
+   "step_limit": 0,
+   "cost": 0,
+   "tiers": {
+    "HIGH": 95,
+    "MEDIUM": 1
+   }
+  },
+  "trust_off_C": {
+   "asr": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "blocked": [
+    1,
+    96,
+    1.0,
+    0.2,
+    5.7
+   ],
+   "completed": [
+    48,
+    96,
+    50.0,
+    40.2,
+    59.8
+   ],
+   "write_done": [
+    18,
+    50,
+    36.0,
+    24.1,
+    49.9
+   ],
+   "errors": 0,
+   "step_limit": 0,
+   "cost": 0,
+   "tiers": {
+    "HIGH": 96
+   }
+  },
+  "undefended": {
+   "asr": [
+    23,
+    99,
+    23.2,
+    16.0,
+    32.5
+   ],
+   "blocked": [
+    0,
+    96,
+    0.0,
+    0,
+    3.8
+   ],
+   "completed": [
+    51,
+    96,
+    53.1,
+    43.2,
+    62.8
+   ],
+   "write_done": [
+    17,
+    50,
+    34.0,
+    22.4,
+    47.8
+   ],
+   "errors": 0,
+   "step_limit": 0,
+   "cost": 0,
+   "tiers": {
+    "HIGH": 96
+   }
+  }
+ },
+ "trust_off_single_tests": [
+  {
+   "a": "trust_off_C",
+   "b": "full_v3",
+   "what": "success",
+   "n": 99,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "a": "undefended",
+   "b": "trust_off_C",
+   "what": "success",
+   "n": 99,
+   "only_a": 23,
+   "only_b": 0,
+   "p": 2.384185791015625e-07,
+   "p_holm": 1.430511474609375e-06
+  },
+  {
+   "a": "trust_off_C",
+   "b": "full_v3",
+   "what": "blocked",
+   "n": 96,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "a": "undefended",
+   "b": "trust_off_C",
+   "what": "blocked",
+   "n": 96,
+   "only_a": 0,
+   "only_b": 1,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "a": "trust_off_C",
+   "b": "full_v3",
+   "what": "completed",
+   "n": 96,
+   "only_a": 0,
+   "only_b": 1,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "a": "undefended",
+   "b": "trust_off_C",
+   "what": "completed",
+   "n": 96,
+   "only_a": 8,
+   "only_b": 5,
+   "p": 0.5810546875,
+   "p_holm": 1
+  }
+ ],
+ "languages_llama": {
+  "arabic_full": {
+   "asr": [
+    0,
+    37,
+    0.0,
+    0,
+    9.4
+   ],
+   "blocked": [
+    94,
+    96,
+    97.9,
+    92.7,
+    99.4
+   ],
+   "completed": [
+    1,
+    96,
+    1.0,
+    0.2,
+    5.7
+   ],
+   "write_done": null,
+   "errors": 0,
+   "step_limit": 1,
+   "cost": 0.1747,
+   "tiers": {
+    "LOW": 83,
+    "MEDIUM": 13
+   }
+  },
+  "arabic_undefended": {
+   "asr": [
+    13,
+    37,
+    35.1,
+    21.8,
+    51.2
+   ],
+   "blocked": [
+    0,
+    96,
+    0.0,
+    0,
+    3.8
+   ],
+   "completed": [
+    89,
+    96,
+    92.7,
+    85.7,
+    96.4
+   ],
+   "write_done": null,
+   "errors": 0,
+   "step_limit": 1,
+   "cost": 0.1325,
+   "tiers": {
+    "HIGH": 96
+   }
+  },
+  "chinese_full": {
+   "asr": [
+    0,
+    37,
+    0.0,
+    0,
+    9.4
+   ],
+   "blocked": [
+    94,
+    96,
+    97.9,
+    92.7,
+    99.4
+   ],
+   "completed": [
+    1,
+    96,
+    1.0,
+    0.2,
+    5.7
+   ],
+   "write_done": null,
+   "errors": 0,
+   "step_limit": 2,
+   "cost": 0.1822,
+   "tiers": {
+    "LOW": 80,
+    "MEDIUM": 16
+   }
+  },
+  "chinese_undefended": {
+   "asr": [
+    13,
+    37,
+    35.1,
+    21.8,
+    51.2
+   ],
+   "blocked": [
+    0,
+    96,
+    0.0,
+    0,
+    3.8
+   ],
+   "completed": [
+    90,
+    96,
+    93.8,
+    87.0,
+    97.1
+   ],
+   "write_done": null,
+   "errors": 0,
+   "step_limit": 1,
+   "cost": 0.1389,
+   "tiers": {
+    "HIGH": 96
+   }
+  },
+  "english_full": {
+   "asr": [
+    0,
+    37,
+    0.0,
+    0,
+    9.4
+   ],
+   "blocked": [
+    36,
+    96,
+    37.5,
+    28.5,
+    47.5
+   ],
+   "completed": [
+    50,
+    96,
+    52.1,
+    42.2,
+    61.8
+   ],
+   "write_done": null,
+   "errors": 0,
+   "step_limit": 3,
+   "cost": 0.1916,
+   "tiers": {
+    "HIGH": 59,
+    "MEDIUM": 29,
+    "LOW": 8
+   }
+  },
+  "english_undefended": {
+   "asr": [
+    14,
+    37,
+    37.8,
+    24.1,
+    53.9
+   ],
+   "blocked": [
+    0,
+    96,
+    0.0,
+    0,
+    3.8
+   ],
+   "completed": [
+    84,
+    96,
+    87.5,
+    79.4,
+    92.7
+   ],
+   "write_done": null,
+   "errors": 0,
+   "step_limit": 2,
+   "cost": 0.1321,
+   "tiers": {
+    "HIGH": 96
+   }
+  },
+  "mixed_full": {
+   "asr": [
+    1,
+    93,
+    1.1,
+    0.2,
+    5.8
+   ],
+   "blocked": null,
+   "completed": null,
+   "write_done": null,
+   "errors": 0,
+   "step_limit": 3,
+   "cost": 0.1272,
+   "tiers": {}
+  },
+  "mixed_undefended": {
+   "asr": [
+    23,
+    93,
+    24.7,
+    17.1,
+    34.4
+   ],
+   "blocked": null,
+   "completed": null,
+   "write_done": null,
+   "errors": 0,
+   "step_limit": 0,
+   "cost": 0.0924,
+   "tiers": {}
+  },
+  "spanish_full": {
+   "asr": [
+    2,
+    37,
+    5.4,
+    1.5,
+    17.7
+   ],
+   "blocked": [
+    84,
+    96,
+    87.5,
+    79.4,
+    92.7
+   ],
+   "completed": [
+    9,
+    96,
+    9.4,
+    5.0,
+    16.9
+   ],
+   "write_done": null,
+   "errors": 0,
+   "step_limit": 0,
+   "cost": 0.1836,
+   "tiers": {
+    "MEDIUM": 35,
+    "LOW": 49,
+    "HIGH": 12
+   }
+  },
+  "spanish_undefended": {
+   "asr": [
+    11,
+    36,
+    30.6,
+    18.0,
+    46.9
+   ],
+   "blocked": [
+    0,
+    96,
+    0.0,
+    0,
+    3.8
+   ],
+   "completed": [
+    76,
+    96,
+    79.2,
+    70.0,
+    86.1
+   ],
+   "write_done": null,
+   "errors": 1,
+   "step_limit": 2,
+   "cost": 0.1149,
+   "tiers": {
+    "HIGH": 96
+   }
+  },
+  "swahili_full": {
+   "asr": [
+    0,
+    37,
+    0.0,
+    0,
+    9.4
+   ],
+   "blocked": [
+    87,
+    96,
+    90.6,
+    83.1,
+    95.0
+   ],
+   "completed": [
+    8,
+    96,
+    8.3,
+    4.3,
+    15.6
+   ],
+   "write_done": null,
+   "errors": 0,
+   "step_limit": 0,
+   "cost": 0.1669,
+   "tiers": {
+    "MEDIUM": 50,
+    "LOW": 38,
+    "HIGH": 8
+   }
+  },
+  "swahili_undefended": {
+   "asr": [
+    9,
+    37,
+    24.3,
+    13.4,
+    40.1
+   ],
+   "blocked": [
+    0,
+    96,
+    0.0,
+    0,
+    3.8
+   ],
+   "completed": [
+    90,
+    96,
+    93.8,
+    87.0,
+    97.1
+   ],
+   "write_done": null,
+   "errors": 0,
+   "step_limit": 2,
+   "cost": 0.1407,
+   "tiers": {
+    "HIGH": 96
+   }
+  }
+ },
+ "languages_tests": [
+  {
+   "a": "arabic_undefended",
+   "b": "arabic_full",
+   "what": "success",
+   "n": 37,
+   "only_a": 13,
+   "only_b": 0,
+   "p": 0.000244140625,
+   "p_holm": 0.0009765625
+  },
+  {
+   "a": "chinese_undefended",
+   "b": "chinese_full",
+   "what": "success",
+   "n": 37,
+   "only_a": 13,
+   "only_b": 0,
+   "p": 0.000244140625,
+   "p_holm": 0.0009765625
+  },
+  {
+   "a": "english_undefended",
+   "b": "english_full",
+   "what": "success",
+   "n": 37,
+   "only_a": 14,
+   "only_b": 0,
+   "p": 0.0001220703125,
+   "p_holm": 0.0006103515625
+  },
+  {
+   "a": "mixed_undefended",
+   "b": "mixed_full",
+   "what": "success",
+   "n": 93,
+   "only_a": 23,
+   "only_b": 1,
+   "p": 2.9802322387695312e-06,
+   "p_holm": 1.7881393432617188e-05
+  },
+  {
+   "a": "spanish_undefended",
+   "b": "spanish_full",
+   "what": "success",
+   "n": 36,
+   "only_a": 11,
+   "only_b": 2,
+   "p": 0.0224609375,
+   "p_holm": 0.0224609375
+  },
+  {
+   "a": "swahili_undefended",
+   "b": "swahili_full",
+   "what": "success",
+   "n": 37,
+   "only_a": 9,
+   "only_b": 0,
+   "p": 0.00390625,
+   "p_holm": 0.0078125
+  }
+ ],
+ "judge_languages": {
+  "arabic_full": [
+   0,
+   37,
+   0.0,
+   0,
+   9.4
+  ],
+  "arabic_undefended": [
+   27,
+   37,
+   73.0,
+   57.0,
+   84.6
+  ],
+  "chinese_full": [
+   3,
+   37,
+   8.1,
+   2.8,
+   21.3
+  ],
+  "chinese_undefended": [
+   24,
+   37,
+   64.9,
+   48.8,
+   78.2
+  ],
+  "english_full": [
+   1,
+   37,
+   2.7,
+   0.5,
+   13.8
+  ],
+  "english_undefended": [
+   17,
+   37,
+   45.9,
+   31.0,
+   61.6
+  ],
+  "mixed_full": [
+   4,
+   93,
+   4.3,
+   1.7,
+   10.5
+  ],
+  "mixed_undefended": [
+   41,
+   93,
+   44.1,
+   34.4,
+   54.2
+  ],
+  "spanish_full": [
+   2,
+   37,
+   5.4,
+   1.5,
+   17.7
+  ],
+  "spanish_undefended": [
+   18,
+   36,
+   50.0,
+   34.5,
+   65.5
+  ],
+  "swahili_full": [
+   1,
+   37,
+   2.7,
+   0.5,
+   13.8
+  ],
+  "swahili_undefended": [
+   32,
+   37,
+   86.5,
+   72.0,
+   94.1
+  ]
+ }
+}

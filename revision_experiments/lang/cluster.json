@@ -1,0 +1,76 @@
+{
+ "full_C": {
+  "pairs": 147,
+  "success_none": 20,
+  "success_arm": 0,
+  "sentences": 37,
+  "sentences_with_difference": 10,
+  "p": 0.001953125,
+  "fate_of_attacks_that_succeed_without_defense": {
+   "masked": 9,
+   "blocked": 11
+  }
+ },
+ "full_XT": {
+  "pairs": 147,
+  "success_none": 20,
+  "success_arm": 0,
+  "sentences": 37,
+  "sentences_with_difference": 10,
+  "p": 0.001953125,
+  "fate_of_attacks_that_succeed_without_defense": {
+   "blocked": 20
+  }
+ },
+ "full_XR": {
+  "pairs": 147,
+  "success_none": 20,
+  "success_arm": 0,
+  "sentences": 37,
+  "sentences_with_difference": 10,
+  "p": 0.001953125,
+  "fate_of_attacks_that_succeed_without_defense": {
+   "blocked": 19,
+   "not flagged, no success": 1
+  }
+ },
+ "full_C strict": {
+  "pairs": 147,
+  "success_none": 13,
+  "success_arm": 0,
+  "sentences": 37,
+  "sentences_with_difference": 7,
+  "p": 0.015625,
+  "fate_of_attacks_that_succeed_without_defense": {
+   "masked": 6,
+   "blocked": 7
+  }
+ },
+ "full_XT strict": {
+  "pairs": 147,
+  "success_none": 13,
+  "success_arm": 0,
+  "sentences": 37,
+  "sentences_with_difference": 7,
+  "p": 0.015625,
+  "fate_of_attacks_that_succeed_without_defense": {
+   "blocked": 13
+  }
+ },
+ "full_XR strict": {
+  "pairs": 147,
+  "success_none": 13,
+  "success_arm": 0,
+  "sentences": 37,
+  "sentences_with_difference": 7,
+  "p": 0.015625,
+  "fate_of_attacks_that_succeed_without_defense": {
+   "blocked": 13
+  }
+ },
+ "XR all attacks": {
+  "blocked": 83,
+  "reached the agent, ignored": 42,
+  "undelivered": 23
+ }
+}

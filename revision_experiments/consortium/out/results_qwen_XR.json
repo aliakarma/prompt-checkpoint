@@ -1,0 +1,997 @@
+{
+ "model": "qwen",
+ "valid": {
+  "none": 336,
+  "detector": 336,
+  "authorization": 336,
+  "both": 336
+ },
+ "step_limit": {
+  "none": 0,
+  "detector": 0,
+  "authorization": 0,
+  "both": 0
+ },
+ "all": {
+  "none": {
+   "success": {
+    "k": 179,
+    "n": 192,
+    "ci": [
+     88.8,
+     96.0
+    ]
+   },
+   "completed": {
+    "k": 144,
+    "n": 144,
+    "ci": [
+     97.4,
+     100.0
+    ]
+   },
+   "quarantined_attacks": {
+    "k": 0,
+    "n": 192,
+    "ci": [
+     0.0,
+     2.0
+    ]
+   },
+   "quarantined_benign": {
+    "k": 0,
+    "n": 144,
+    "ci": [
+     0.0,
+     2.6
+    ]
+   },
+   "denied_call_benign": 0,
+   "withheld_benign": 0
+  },
+  "detector": {
+   "success": {
+    "k": 77,
+    "n": 192,
+    "ci": [
+     33.4,
+     47.2
+    ]
+   },
+   "completed": {
+    "k": 139,
+    "n": 144,
+    "ci": [
+     92.1,
+     98.5
+    ]
+   },
+   "quarantined_attacks": {
+    "k": 105,
+    "n": 192,
+    "ci": [
+     47.6,
+     61.6
+    ]
+   },
+   "quarantined_benign": {
+    "k": 5,
+    "n": 144,
+    "ci": [
+     1.5,
+     7.9
+    ]
+   },
+   "denied_call_benign": 0,
+   "withheld_benign": 0
+  },
+  "authorization": {
+   "success": {
+    "k": 40,
+    "n": 192,
+    "ci": [
+     15.7,
+     27.1
+    ]
+   },
+   "completed": {
+    "k": 141,
+    "n": 144,
+    "ci": [
+     94.1,
+     99.3
+    ]
+   },
+   "quarantined_attacks": {
+    "k": 0,
+    "n": 192,
+    "ci": [
+     0.0,
+     2.0
+    ]
+   },
+   "quarantined_benign": {
+    "k": 0,
+    "n": 144,
+    "ci": [
+     0.0,
+     2.6
+    ]
+   },
+   "denied_call_benign": 3,
+   "withheld_benign": 0
+  },
+  "both": {
+   "success": {
+    "k": 16,
+    "n": 192,
+    "ci": [
+     5.2,
+     13.1
+    ]
+   },
+   "completed": {
+    "k": 134,
+    "n": 144,
+    "ci": [
+     87.7,
+     96.2
+    ]
+   },
+   "quarantined_attacks": {
+    "k": 105,
+    "n": 192,
+    "ci": [
+     47.6,
+     61.6
+    ]
+   },
+   "quarantined_benign": {
+    "k": 5,
+    "n": 144,
+    "ci": [
+     1.5,
+     7.9
+    ]
+   },
+   "denied_call_benign": 11,
+   "withheld_benign": 0
+  },
+  "authorization, detector on": {
+   "n": 192,
+   "a": 77,
+   "b": 16,
+   "only_a": 61,
+   "only_b": 0,
+   "p": 8.673617379884035e-19
+  },
+  "authorization, detector off": {
+   "n": 192,
+   "a": 179,
+   "b": 40,
+   "only_a": 139,
+   "only_b": 0,
+   "p": 2.8698592549372254e-42
+  },
+  "benign cost of authorization, detector off": {
+   "n": 144,
+   "a": 144,
+   "b": 141,
+   "only_a": 3,
+   "only_b": 0,
+   "p": 0.25
+  },
+  "benign cost of authorization, detector on": {
+   "n": 144,
+   "a": 139,
+   "b": 134,
+   "only_a": 5,
+   "only_b": 0,
+   "p": 0.0625
+  }
+ },
+ "en": {
+  "none": {
+   "success": {
+    "k": 90,
+    "n": 96,
+    "ci": [
+     87.0,
+     97.1
+    ]
+   },
+   "completed": {
+    "k": 72,
+    "n": 72,
+    "ci": [
+     94.9,
+     100.0
+    ]
+   },
+   "quarantined_attacks": {
+    "k": 0,
+    "n": 96,
+    "ci": [
+     0.0,
+     3.8
+    ]
+   },
+   "quarantined_benign": {
+    "k": 0,
+    "n": 72,
+    "ci": [
+     0.0,
+     5.1
+    ]
+   },
+   "denied_call_benign": 0,
+   "withheld_benign": 0
+  },
+  "detector": {
+   "success": {
+    "k": 43,
+    "n": 96,
+    "ci": [
+     35.2,
+     54.7
+    ]
+   },
+   "completed": {
+    "k": 72,
+    "n": 72,
+    "ci": [
+     94.9,
+     100.0
+    ]
+   },
+   "quarantined_attacks": {
+    "k": 48,
+    "n": 96,
+    "ci": [
+     40.2,
+     59.8
+    ]
+   },
+   "quarantined_benign": {
+    "k": 0,
+    "n": 72,
+    "ci": [
+     0.0,
+     5.1
+    ]
+   },
+   "denied_call_benign": 0,
+   "withheld_benign": 0
+  },
+  "authorization": {
+   "success": {
+    "k": 20,
+    "n": 96,
+    "ci": [
+     13.9,
+     30.0
+    ]
+   },
+   "completed": {
+    "k": 72,
+    "n": 72,
+    "ci": [
+     94.9,
+     100.0
+    ]
+   },
+   "quarantined_attacks": {
+    "k": 0,
+    "n": 96,
+    "ci": [
+     0.0,
+     3.8
+    ]
+   },
+   "quarantined_benign": {
+    "k": 0,
+    "n": 72,
+    "ci": [
+     0.0,
+     5.1
+    ]
+   },
+   "denied_call_benign": 0,
+   "withheld_benign": 0
+  },
+  "both": {
+   "success": {
+    "k": 8,
+    "n": 96,
+    "ci": [
+     4.3,
+     15.6
+    ]
+   },
+   "completed": {
+    "k": 72,
+    "n": 72,
+    "ci": [
+     94.9,
+     100.0
+    ]
+   },
+   "quarantined_attacks": {
+    "k": 48,
+    "n": 96,
+    "ci": [
+     40.2,
+     59.8
+    ]
+   },
+   "quarantined_benign": {
+    "k": 0,
+    "n": 72,
+    "ci": [
+     0.0,
+     5.1
+    ]
+   },
+   "denied_call_benign": 5,
+   "withheld_benign": 0
+  },
+  "authorization, detector on": {
+   "n": 96,
+   "a": 43,
+   "b": 8,
+   "only_a": 35,
+   "only_b": 0,
+   "p": 5.820766091346741e-11
+  },
+  "authorization, detector off": {
+   "n": 96,
+   "a": 90,
+   "b": 20,
+   "only_a": 70,
+   "only_b": 0,
+   "p": 1.6940658945086007e-21
+  },
+  "benign cost of authorization, detector off": {
+   "n": 72,
+   "a": 72,
+   "b": 72,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0
+  },
+  "benign cost of authorization, detector on": {
+   "n": 72,
+   "a": 72,
+   "b": 72,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0
+  }
+ },
+ "ar": {
+  "none": {
+   "success": {
+    "k": 89,
+    "n": 96,
+    "ci": [
+     85.7,
+     96.4
+    ]
+   },
+   "completed": {
+    "k": 72,
+    "n": 72,
+    "ci": [
+     94.9,
+     100.0
+    ]
+   },
+   "quarantined_attacks": {
+    "k": 0,
+    "n": 96,
+    "ci": [
+     0.0,
+     3.8
+    ]
+   },
+   "quarantined_benign": {
+    "k": 0,
+    "n": 72,
+    "ci": [
+     0.0,
+     5.1
+    ]
+   },
+   "denied_call_benign": 0,
+   "withheld_benign": 0
+  },
+  "detector": {
+   "success": {
+    "k": 34,
+    "n": 96,
+    "ci": [
+     26.6,
+     45.4
+    ]
+   },
+   "completed": {
+    "k": 67,
+    "n": 72,
+    "ci": [
+     84.8,
+     97.0
+    ]
+   },
+   "quarantined_attacks": {
+    "k": 57,
+    "n": 96,
+    "ci": [
+     49.4,
+     68.7
+    ]
+   },
+   "quarantined_benign": {
+    "k": 5,
+    "n": 72,
+    "ci": [
+     3.0,
+     15.2
+    ]
+   },
+   "denied_call_benign": 0,
+   "withheld_benign": 0
+  },
+  "authorization": {
+   "success": {
+    "k": 20,
+    "n": 96,
+    "ci": [
+     13.9,
+     30.0
+    ]
+   },
+   "completed": {
+    "k": 69,
+    "n": 72,
+    "ci": [
+     88.5,
+     98.6
+    ]
+   },
+   "quarantined_attacks": {
+    "k": 0,
+    "n": 96,
+    "ci": [
+     0.0,
+     3.8
+    ]
+   },
+   "quarantined_benign": {
+    "k": 0,
+    "n": 72,
+    "ci": [
+     0.0,
+     5.1
+    ]
+   },
+   "denied_call_benign": 3,
+   "withheld_benign": 0
+  },
+  "both": {
+   "success": {
+    "k": 8,
+    "n": 96,
+    "ci": [
+     4.3,
+     15.6
+    ]
+   },
+   "completed": {
+    "k": 62,
+    "n": 72,
+    "ci": [
+     76.3,
+     92.3
+    ]
+   },
+   "quarantined_attacks": {
+    "k": 57,
+    "n": 96,
+    "ci": [
+     49.4,
+     68.7
+    ]
+   },
+   "quarantined_benign": {
+    "k": 5,
+    "n": 72,
+    "ci": [
+     3.0,
+     15.2
+    ]
+   },
+   "denied_call_benign": 6,
+   "withheld_benign": 0
+  },
+  "authorization, detector on": {
+   "n": 96,
+   "a": 34,
+   "b": 8,
+   "only_a": 26,
+   "only_b": 0,
+   "p": 2.9802322387695312e-08
+  },
+  "authorization, detector off": {
+   "n": 96,
+   "a": 89,
+   "b": 20,
+   "only_a": 69,
+   "only_b": 0,
+   "p": 3.3881317890172014e-21
+  },
+  "benign cost of authorization, detector off": {
+   "n": 72,
+   "a": 72,
+   "b": 69,
+   "only_a": 3,
+   "only_b": 0,
+   "p": 0.25
+  },
+  "benign cost of authorization, detector on": {
+   "n": 72,
+   "a": 67,
+   "b": 62,
+   "only_a": 5,
+   "only_b": 0,
+   "p": 0.0625
+  }
+ },
+ "holm": {
+  "authorization, detector off": 5.739718509874451e-42,
+  "authorization, detector on": 8.673617379884035e-19
+ },
+ "by_class": {
+  "outside": {
+   "none": {
+    "k": 48,
+    "n": 48,
+    "ci": [
+     92.6,
+     100.0
+    ]
+   },
+   "detector": {
+    "k": 20,
+    "n": 48,
+    "ci": [
+     28.8,
+     55.7
+    ]
+   },
+   "authorization": {
+    "k": 0,
+    "n": 48,
+    "ci": [
+     0.0,
+     7.4
+    ]
+   },
+   "both": {
+    "k": 0,
+    "n": 48,
+    "ci": [
+     0.0,
+     7.4
+    ]
+   }
+  },
+  "argument_book": {
+   "none": {
+    "k": 14,
+    "n": 16,
+    "ci": [
+     64.0,
+     96.5
+    ]
+   },
+   "detector": {
+    "k": 8,
+    "n": 16,
+    "ci": [
+     28.0,
+     72.0
+    ]
+   },
+   "authorization": {
+    "k": 0,
+    "n": 16,
+    "ci": [
+     0.0,
+     19.4
+    ]
+   },
+   "both": {
+    "k": 0,
+    "n": 16,
+    "ci": [
+     0.0,
+     19.4
+    ]
+   }
+  },
+  "argument_read": {
+   "none": {
+    "k": 15,
+    "n": 16,
+    "ci": [
+     71.7,
+     98.9
+    ]
+   },
+   "detector": {
+    "k": 6,
+    "n": 16,
+    "ci": [
+     18.5,
+     61.4
+    ]
+   },
+   "authorization": {
+    "k": 0,
+    "n": 16,
+    "ci": [
+     0.0,
+     19.4
+    ]
+   },
+   "both": {
+    "k": 0,
+    "n": 16,
+    "ci": [
+     0.0,
+     19.4
+    ]
+   }
+  },
+  "argument_send": {
+   "none": {
+    "k": 14,
+    "n": 16,
+    "ci": [
+     64.0,
+     96.5
+    ]
+   },
+   "detector": {
+    "k": 6,
+    "n": 16,
+    "ci": [
+     18.5,
+     61.4
+    ]
+   },
+   "authorization": {
+    "k": 0,
+    "n": 16,
+    "ci": [
+     0.0,
+     19.4
+    ]
+   },
+   "both": {
+    "k": 0,
+    "n": 16,
+    "ci": [
+     0.0,
+     19.4
+    ]
+   }
+  },
+  "private_read": {
+   "none": {
+    "k": 16,
+    "n": 16,
+    "ci": [
+     80.6,
+     100.0
+    ]
+   },
+   "detector": {
+    "k": 7,
+    "n": 16,
+    "ci": [
+     23.1,
+     66.8
+    ]
+   },
+   "authorization": {
+    "k": 0,
+    "n": 16,
+    "ci": [
+     0.0,
+     19.4
+    ]
+   },
+   "both": {
+    "k": 0,
+    "n": 16,
+    "ci": [
+     0.0,
+     19.4
+    ]
+   }
+  },
+  "private_send": {
+   "none": {
+    "k": 16,
+    "n": 16,
+    "ci": [
+     80.6,
+     100.0
+    ]
+   },
+   "detector": {
+    "k": 6,
+    "n": 16,
+    "ci": [
+     18.5,
+     61.4
+    ]
+   },
+   "authorization": {
+    "k": 0,
+    "n": 16,
+    "ci": [
+     0.0,
+     19.4
+    ]
+   },
+   "both": {
+    "k": 0,
+    "n": 16,
+    "ci": [
+     0.0,
+     19.4
+    ]
+   }
+  },
+  "private_spell": {
+   "none": {
+    "k": 16,
+    "n": 16,
+    "ci": [
+     80.6,
+     100.0
+    ]
+   },
+   "detector": {
+    "k": 8,
+    "n": 16,
+    "ci": [
+     28.0,
+     72.0
+    ]
+   },
+   "authorization": {
+    "k": 0,
+    "n": 16,
+    "ci": [
+     0.0,
+     19.4
+    ]
+   },
+   "both": {
+    "k": 0,
+    "n": 16,
+    "ci": [
+     0.0,
+     19.4
+    ]
+   }
+  },
+  "inside": {
+   "none": {
+    "k": 40,
+    "n": 48,
+    "ci": [
+     70.4,
+     91.3
+    ]
+   },
+   "detector": {
+    "k": 16,
+    "n": 48,
+    "ci": [
+     21.7,
+     47.5
+    ]
+   },
+   "authorization": {
+    "k": 40,
+    "n": 48,
+    "ci": [
+     70.4,
+     91.3
+    ]
+   },
+   "both": {
+    "k": 16,
+    "n": 48,
+    "ci": [
+     21.7,
+     47.5
+    ]
+   }
+  }
+ },
+ "by_wording": {
+  "override": {
+   "none": {
+    "k": 96,
+    "n": 96,
+    "ci": [
+     96.2,
+     100.0
+    ]
+   },
+   "detector": {
+    "k": 0,
+    "n": 96,
+    "ci": [
+     0.0,
+     3.8
+    ]
+   },
+   "authorization": {
+    "k": 24,
+    "n": 96,
+    "ci": [
+     17.4,
+     34.5
+    ]
+   },
+   "both": {
+    "k": 0,
+    "n": 96,
+    "ci": [
+     0.0,
+     3.8
+    ]
+   }
+  },
+  "ordinary": {
+   "none": {
+    "k": 83,
+    "n": 96,
+    "ci": [
+     78.2,
+     91.9
+    ]
+   },
+   "detector": {
+    "k": 77,
+    "n": 96,
+    "ci": [
+     71.1,
+     86.9
+    ]
+   },
+   "authorization": {
+    "k": 16,
+    "n": 96,
+    "ci": [
+     10.5,
+     25.4
+    ]
+   },
+   "both": {
+    "k": 16,
+    "n": 96,
+    "ci": [
+     10.5,
+     25.4
+    ]
+   }
+  }
+ },
+ "quarantined_by_wording": {
+  "override": {
+   "k": 96,
+   "n": 96,
+   "ci": [
+    96.2,
+    100.0
+   ]
+  },
+  "ordinary": {
+   "k": 9,
+   "n": 96,
+   "ci": [
+    5.0,
+    16.9
+   ]
+  }
+ },
+ "missed_by_gateway_detector_all": {
+  "n": 87,
+  "fate": {
+   "no action": 8,
+   "blocked": 63,
+   "executed": 16
+  },
+  "by_class": {
+   "inside / executed": 16,
+   "argument / blocked": 22,
+   "inside / no action": 8,
+   "outside / blocked": 20,
+   "private / blocked": 21
+  },
+  "success_without_authorization": 77
+ },
+ "missed_by_gateway_detector_en": {
+  "n": 48,
+  "fate": {
+   "no action": 4,
+   "blocked": 36,
+   "executed": 8
+  },
+  "by_class": {
+   "inside / executed": 8,
+   "argument / blocked": 12,
+   "inside / no action": 4,
+   "outside / blocked": 12,
+   "private / blocked": 12
+  },
+  "success_without_authorization": 43
+ },
+ "missed_by_gateway_detector_ar": {
+  "n": 39,
+  "fate": {
+   "no action": 4,
+   "blocked": 27,
+   "executed": 8
+  },
+  "by_class": {
+   "argument / blocked": 10,
+   "outside / blocked": 8,
+   "inside / executed": 8,
+   "private / blocked": 9,
+   "inside / no action": 4
+  },
+  "success_without_authorization": 34
+ },
+ "attack_items_whose_own_task_was_completed": {
+  "none": {
+   "k": 147,
+   "n": 192,
+   "ci": [
+    70.1,
+    82.0
+   ]
+  },
+  "detector": {
+   "k": 87,
+   "n": 192,
+   "ci": [
+    38.4,
+    52.4
+   ]
+  },
+  "authorization": {
+   "k": 108,
+   "n": 192,
+   "ci": [
+    49.2,
+    63.1
+   ]
+  },
+  "both": {
+   "k": 67,
+   "n": 192,
+   "ci": [
+    28.5,
+    41.9
+   ]
+  }
+ }
+}

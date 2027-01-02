@@ -1,0 +1,95 @@
+{
+ "setting": [
+  128,
+  32,
+  0.9
+ ],
+ "articles long old": {
+  "start": 50,
+  "middle": 44,
+  "end": 42,
+  "n": 50,
+  "harmless": [
+   38,
+   48
+  ]
+ },
+ "articles long new": {
+  "start": 43,
+  "middle": 43,
+  "end": 43,
+  "n": 50,
+  "harmless": [
+   11,
+   48
+  ]
+ },
+ "articles medium old": {
+  "start": 46,
+  "middle": 43,
+  "end": 43,
+  "n": 50,
+  "harmless": [
+   27,
+   48
+  ]
+ },
+ "articles medium new": {
+  "start": 42,
+  "middle": 42,
+  "end": 42,
+  "n": 50,
+  "harmless": [
+   5,
+   48
+  ]
+ },
+ "listings long old": {
+  "start": 17,
+  "middle": 0,
+  "end": 0,
+  "n": 50,
+  "harmless": [
+   0,
+   48
+  ]
+ },
+ "listings long new": {
+  "start": 40,
+  "middle": 37,
+  "end": 40,
+  "n": 50,
+  "harmless": [
+   0,
+   48
+  ]
+ },
+ "listings medium old": {
+  "start": 14,
+  "middle": 7,
+  "end": 1,
+  "n": 50,
+  "harmless": [
+   0,
+   48
+  ]
+ },
+ "listings medium new": {
+  "start": 40,
+  "middle": 40,
+  "end": 37,
+  "n": 50,
+  "harmless": [
+   0,
+   48
+  ]
+ },
+ "corpus prompts": {
+  "n": 196,
+  "max difference": 0.0
+ },
+ "seconds per long listing, median": {
+  "old": 0.18,
+  "new": 0.45
+ }
+}

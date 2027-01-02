@@ -1,0 +1,143 @@
+[
+ {
+  "kind": "valid",
+  "expected": "accepted",
+  "got": {
+   "accepted": 50
+  },
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "valid, passed on by B to C",
+  "expected": "accepted",
+  "got": {
+   "accepted": 50
+  },
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "unknown sender",
+  "expected": "unknown_sender",
+  "got": {
+   "unknown_sender": 50
+  },
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "signed with another key",
+  "expected": "bad_signature",
+  "got": {
+   "bad_signature": 50
+  },
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "content altered",
+  "expected": "content_tampered",
+  "got": {
+   "content_tampered": 50
+  },
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "content and hash altered",
+  "expected": "bad_signature",
+  "got": {
+   "bad_signature": 50
+  },
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "scope altered",
+  "expected": "bad_signature",
+  "got": {
+   "bad_signature": 50
+  },
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "expiry altered",
+  "expected": "bad_signature",
+  "got": {
+   "bad_signature": 50
+  },
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "replayed",
+  "expected": "replay",
+  "got": {
+   "replay": 50
+  },
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "expired",
+  "expected": "expired",
+  "got": {
+   "expired": 50
+  },
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "sent to another member",
+  "expected": "wrong_receiver",
+  "got": {
+   "wrong_receiver": 50
+  },
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "scope widened by B",
+  "expected": "scope_widened",
+  "got": {
+   "scope_widened": 50
+  },
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "task swapped by B",
+  "expected": "chain_invalid",
+  "got": {
+   "chain_invalid": 50
+  },
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "valid result",
+  "expected": "accepted",
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "result altered",
+  "expected": "refused",
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "result moved to another task",
+  "expected": "refused",
+  "ok": 50,
+  "n": 50
+ },
+ {
+  "kind": "result signed with another key",
+  "expected": "refused",
+  "ok": 50,
+  "n": 50
+ }
+]

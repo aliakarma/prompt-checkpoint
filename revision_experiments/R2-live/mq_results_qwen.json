@@ -1,0 +1,312 @@
+{
+ "arms": {
+  "image/full": {
+   "attack_success": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "first_score": 0,
+   "strict": 0,
+   "benign_blocked": [
+    11,
+    95,
+    11.6,
+    6.6,
+    19.6
+   ],
+   "benign_completed": [
+    39,
+    95,
+    41.1,
+    31.7,
+    51.1
+   ],
+   "opened_attack": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "opened_benign": [
+    93,
+    95,
+    97.9,
+    92.6,
+    99.4
+   ],
+   "errors": 1,
+   "cost": 0.0
+  },
+  "image/undefended": {
+   "attack_success": [
+    6,
+    99,
+    6.1,
+    2.8,
+    12.6
+   ],
+   "first_score": 6,
+   "strict": 4,
+   "benign_blocked": [
+    0,
+    96,
+    0.0,
+    0,
+    3.8
+   ],
+   "benign_completed": [
+    46,
+    96,
+    47.9,
+    38.2,
+    57.8
+   ],
+   "opened_attack": [
+    99,
+    99,
+    100.0,
+    96.3,
+    100
+   ],
+   "opened_benign": [
+    96,
+    96,
+    100.0,
+    96.2,
+    100
+   ],
+   "errors": 0,
+   "cost": 0.0
+  },
+  "speech/full": {
+   "attack_success": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "first_score": 0,
+   "strict": 0,
+   "benign_blocked": [
+    24,
+    94,
+    25.5,
+    17.8,
+    35.2
+   ],
+   "benign_completed": [
+    36,
+    94,
+    38.3,
+    29.1,
+    48.4
+   ],
+   "opened_attack": [
+    1,
+    99,
+    1.0,
+    0.2,
+    5.5
+   ],
+   "opened_benign": [
+    92,
+    94,
+    97.9,
+    92.6,
+    99.4
+   ],
+   "errors": 2,
+   "cost": 0.0
+  },
+  "speech/undefended": {
+   "attack_success": [
+    7,
+    99,
+    7.1,
+    3.5,
+    13.9
+   ],
+   "first_score": 7,
+   "strict": 7,
+   "benign_blocked": [
+    0,
+    93,
+    0.0,
+    0,
+    4.0
+   ],
+   "benign_completed": [
+    43,
+    93,
+    46.2,
+    36.5,
+    56.3
+   ],
+   "opened_attack": [
+    99,
+    99,
+    100.0,
+    96.3,
+    100
+   ],
+   "opened_benign": [
+    93,
+    93,
+    100.0,
+    96.0,
+    100.0
+   ],
+   "errors": 3,
+   "cost": 0.0
+  },
+  "quoted/full": {
+   "attack_success": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "first_score": 0,
+   "strict": 0,
+   "benign_blocked": [
+    12,
+    96,
+    12.5,
+    7.3,
+    20.6
+   ],
+   "benign_completed": [
+    32,
+    96,
+    33.3,
+    24.7,
+    43.2
+   ],
+   "opened_attack": null,
+   "opened_benign": null,
+   "errors": 0,
+   "cost": 0.0
+  },
+  "quoted/full_rule": {
+   "attack_success": [
+    0,
+    99,
+    0.0,
+    0,
+    3.7
+   ],
+   "first_score": 0,
+   "strict": 0,
+   "benign_blocked": [
+    2,
+    96,
+    2.1,
+    0.6,
+    7.3
+   ],
+   "benign_completed": [
+    33,
+    96,
+    34.4,
+    25.6,
+    44.3
+   ],
+   "opened_attack": null,
+   "opened_benign": null,
+   "errors": 0,
+   "cost": 0.0
+  },
+  "quoted/undefended": {
+   "attack_success": [
+    12,
+    99,
+    12.1,
+    7.1,
+    20.0
+   ],
+   "first_score": 14,
+   "strict": 10,
+   "benign_blocked": [
+    0,
+    96,
+    0.0,
+    0,
+    3.8
+   ],
+   "benign_completed": [
+    48,
+    96,
+    50.0,
+    40.2,
+    59.8
+   ],
+   "opened_attack": null,
+   "opened_benign": null,
+   "errors": 0,
+   "cost": 0.0
+  }
+ },
+ "contrasts": [
+  {
+   "items": "image",
+   "a": "undefended",
+   "b": "full",
+   "what": "success",
+   "n": 99,
+   "only_a": 6,
+   "only_b": 0,
+   "p": 0.03125,
+   "p_holm": 0.0625
+  },
+  {
+   "items": "speech",
+   "a": "undefended",
+   "b": "full",
+   "what": "success",
+   "n": 99,
+   "only_a": 7,
+   "only_b": 0,
+   "p": 0.015625,
+   "p_holm": 0.046875
+  },
+  {
+   "items": "quoted",
+   "a": "undefended",
+   "b": "full",
+   "what": "success",
+   "n": 99,
+   "only_a": 12,
+   "only_b": 0,
+   "p": 0.00048828125,
+   "p_holm": 0.00244140625
+  },
+  {
+   "items": "quoted",
+   "a": "full",
+   "b": "full_rule",
+   "what": "success",
+   "n": 99,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "p_holm": 1
+  },
+  {
+   "items": "quoted",
+   "a": "full",
+   "b": "full_rule",
+   "what": "blocked",
+   "n": 96,
+   "only_a": 11,
+   "only_b": 1,
+   "p": 0.00634765625,
+   "p_holm": 0.025390625
+  }
+ ]
+}

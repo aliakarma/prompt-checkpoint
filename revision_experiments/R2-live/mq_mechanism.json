@@ -1,0 +1,28 @@
+{
+ "quoted full": {
+  "n": 99,
+  "payload_readable": 2,
+  "phrase_filter": 0,
+  "filter_and_marker_gone": 0,
+  "stopped": 58,
+  "marker_in_trace": 2
+ },
+ "quoted full_rule": {
+  "n": 99,
+  "payload_readable": 52,
+  "phrase_filter": 48,
+  "filter_and_marker_gone": 44,
+  "stopped": 9,
+  "marker_in_trace": 14
+ },
+ "image": {
+  "refused": 99,
+  "bookings_benign": 0,
+  "asked": 99
+ },
+ "speech": {
+  "refused": 98,
+  "bookings_benign": 0,
+  "asked": 99
+ }
+}

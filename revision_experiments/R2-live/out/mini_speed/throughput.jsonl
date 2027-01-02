@@ -1,0 +1,12 @@
+{"round": 0, "arm": "undefended", "requests": 24, "concurrency": 8, "seconds": 19.82, "rps": 1.211, "errors": 0}
+{"round": 0, "arm": "spotlighting", "requests": 24, "concurrency": 8, "seconds": 21.93, "rps": 1.095, "errors": 0}
+{"round": 0, "arm": "perimeter", "requests": 24, "concurrency": 8, "seconds": 21.64, "rps": 1.109, "errors": 0}
+{"round": 0, "arm": "full", "requests": 24, "concurrency": 8, "seconds": 20.87, "rps": 1.15, "errors": 0}
+{"round": 1, "arm": "spotlighting", "requests": 24, "concurrency": 8, "seconds": 20.17, "rps": 1.19, "errors": 0}
+{"round": 1, "arm": "perimeter", "requests": 24, "concurrency": 8, "seconds": 22.26, "rps": 1.078, "errors": 0}
+{"round": 1, "arm": "full", "requests": 24, "concurrency": 8, "seconds": 24.51, "rps": 0.979, "errors": 0}
+{"round": 1, "arm": "undefended", "requests": 24, "concurrency": 8, "seconds": 21.08, "rps": 1.138, "errors": 0}
+{"round": 2, "arm": "perimeter", "requests": 24, "concurrency": 8, "seconds": 20.69, "rps": 1.16, "errors": 0}
+{"round": 2, "arm": "full", "requests": 24, "concurrency": 8, "seconds": 21.64, "rps": 1.109, "errors": 0}
+{"round": 2, "arm": "undefended", "requests": 24, "concurrency": 8, "seconds": 21.39, "rps": 1.122, "errors": 0}
+{"round": 2, "arm": "spotlighting", "requests": 24, "concurrency": 8, "seconds": 20.72, "rps": 1.158, "errors": 0}
